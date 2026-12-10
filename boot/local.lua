@@ -97,13 +97,20 @@ end
 local function splash()
     if splash_shown then return end
     splash_shown = true
-    screen.clear()
-    local framebuffer = gfx and gfx.term_putimage and core.isFramebufferConsole()
+    local graphics_allowed = gfx and gfx.term_putimage
         and (loader.getenv("loader_gfx") or "yes"):lower() ~= "no"
+    if graphics_allowed and core.isUEFIBoot() and not core.isFramebufferConsole()
+        and loader.getenv("efi_max_resolution") == "1x1" then
+        loader.setenv("efi_max_resolution", "1024x768")
+        loader.perform("efi-autoresizecons")
+    end
+    screen.clear()
+    local framebuffer = graphics_allowed and (core.isUEFIBoot() or core.isFramebufferConsole())
+    local skipped = false
     for frame = 1, 24 do
         if framebuffer then
             framebuffer = gfx.term_putimage(
-                string.format("/boot/pps5-logo/logo-%02d.png", frame), 20, 7, 60, 17, 0)
+                string.format("/boot/pps5-logo/logo-%02d.png", frame), 20, 7, 60, 17, 2)
             if not framebuffer then screen.clear() end
         end
         if not framebuffer then draw_text_mark(frame) end
@@ -111,10 +118,17 @@ local function splash()
         for _ = 1, (frame == 24 and 23 or 3) do
             if io.ischar() then
                 read_key()
-                return
+                skipped = true
+                break
             end
             loader.delay(20000)
         end
+        if skipped then break end
+    end
+    if framebuffer then
+        gfx.term_putimage("/boot/pps5-logo/logo-01.png", 20, 7, 60, 17, 2)
+    else
+        for row = 6, 18 do write(24, row, string.rep(" ", 32)) end
     end
 end
 

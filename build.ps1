@@ -49,8 +49,8 @@ try {
     $auto = [regex]::Replace($auto,'(?m)^[ \t]*"(Add User|Root Password|Services)" [^\n]*\n','')
     [IO.File]::WriteAllText((Join-Path $PWD 'cache/bsdinstall-auto.pps5'), $auto)
 
-    Invoke-IsoTool -indev $base -outdev $Output -map $payload /pps5 -map cache/packages /pps5/packages -map boot/local.lua /boot/lua/local.lua -map boot/frames /boot/pps5-logo -map cache/startbsdinstall.pps5 /usr/libexec/bsdinstall/startbsdinstall -map cache/bsdinstall-auto.pps5 /usr/libexec/bsdinstall/auto -map installer/local.post-configure /usr/libexec/bsdinstall/local.post-configure -chmod 0755 /usr/libexec/bsdinstall/startbsdinstall /usr/libexec/bsdinstall/auto /usr/libexec/bsdinstall/local.post-configure /pps5 /pps5/packages /boot/pps5-logo '--' -chmod 0644 /boot/lua/local.lua '--' -chown_r 0 /pps5 /boot/pps5-logo '--' -chgrp_r 0 /pps5 /boot/pps5-logo '--' -boot_image any replay -commit
-    Invoke-IsoTool -indev $Output -report_el_torito plain
+    Invoke-IsoTool -indev $base -outdev $Output -follow param -map $payload /pps5 -map cache/packages /pps5/packages -map boot/local.lua /boot/lua/local.lua -map boot/frames /boot/pps5-logo -map cache/startbsdinstall.pps5 /usr/libexec/bsdinstall/startbsdinstall -map cache/bsdinstall-auto.pps5 /usr/libexec/bsdinstall/auto -map installer/local.post-configure /usr/libexec/bsdinstall/local.post-configure -chmod 0755 /usr/libexec/bsdinstall/startbsdinstall /usr/libexec/bsdinstall/auto /usr/libexec/bsdinstall/local.post-configure /pps5 /pps5/packages /boot/pps5-logo '--' -chmod 0644 /boot/lua/local.lua '--' -chown_r 0 /pps5 /boot/pps5-logo '--' -chgrp_r 0 /pps5 /boot/pps5-logo '--' -boot_image any replay -commit
+    Invoke-IsoTool -indev $Output  -report_el_torito plain -ls /pps5/packages/install-order '--'
     Get-FileHash $Output -Algorithm SHA256
 } finally {
     Pop-Location

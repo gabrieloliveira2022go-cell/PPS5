@@ -1,0 +1,49 @@
+#!/bin/sh
+set -eu
+
+if [ "$(id -u)" -eq 0 ]; then
+    printf '%s\n' 'Abra o PPS5 com seu usuário comum.' >&2
+    exit 1
+fi
+if [ -z "${DISPLAY:-}" ]; then
+    export PPS5_STARTX=yes
+    exec /usr/local/bin/startx /usr/local/bin/pps5 --
+fi
+
+umask 077
+state_dir="$HOME/.local/share/pps5"
+mkdir -p "$state_dir/firefox"
+run_dir=$(mktemp -d "${TMPDIR:-/tmp}/pps5.XXXXXXXX")
+server_pid=
+wm_pid=
+cleanup() {
+    if [ -n "$wm_pid" ]; then kill "$wm_pid" 2>/dev/null || :; fi
+    if [ -n "$server_pid" ]; then
+        kill "$server_pid" 2>/dev/null || :
+        wait "$server_pid" 2>/dev/null || :
+    fi
+    rm -f "$run_dir/ready"
+    rmdir "$run_dir"
+}
+trap cleanup EXIT
+trap 'exit 1' HUP INT TERM
+
+/usr/local/bin/python3 /usr/local/share/pps5/server.py "$run_dir/ready" &
+server_pid=$!
+attempts=0
+while [ ! -f "$run_dir/ready" ]; do
+    if ! kill -0 "$server_pid" 2>/dev/null || [ "$attempts" -ge 10 ]; then
+        printf '%s\n' 'O servidor local do PPS5 não iniciou. Verifique a porta 4055.' >&2
+        exit 1
+    fi
+    attempts=$((attempts + 1))
+    sleep 1
+done
+
+# startx hands off this flag through the X session environment.
+if [ "${PPS5_STARTX:-}" = yes ]; then
+    /usr/local/bin/openbox --sm-disable &
+    wm_pid=$!
+fi
+/usr/local/bin/firefox --no-remote --profile "$state_dir/firefox" --kiosk http://127.0.0.1:4055/
+

@@ -1,0 +1,6 @@
+/cache/
+/dist/
+*.iso
+*.qcow2
+*.log
+

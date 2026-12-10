@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /bin/sh /usr/local/share/pps5-setup/install.sh

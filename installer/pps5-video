@@ -72,7 +72,12 @@ if [ -n "$firmware_prefix" ]; then
         esac
     done
 fi
-pkg install "$@"
+if [ "$vendor" = 10de ]; then
+    # Keep NVIDIA's userland and kernel module on the same driver version.
+    pkg install -r FreeBSD "$@"
+else
+    pkg install "$@"
+fi
 pkg info -e "$package" || fail "O pacote $package não foi instalado."
 [ -f "/boot/modules/$module.ko" ] || fail "Módulo ausente: $module"
 sysrc pps5_video_driver="$module" pps5_video_enable=YES

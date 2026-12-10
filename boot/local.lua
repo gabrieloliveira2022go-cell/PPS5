@@ -71,51 +71,39 @@ local function read_key()
 end
 
 local splash_shown = false
-local text_fragments = {
-    { spin = -1, color = color.RED, rows = { {38,8,5}, {40,9,5}, {42,10,4}, {44,11,2} } },
-    { spin = 1, color = color.MAGENTA, rows = { {33,10,3}, {32,11,4}, {32,12,3}, {33,13,2} } },
-    { spin = 0, color = color.BLUE, rows = { {43,12,3}, {40,13,5}, {38,14,5}, {36,15,4} } },
-}
+local palette = { r = color.RED, v = color.MAGENTA, b = color.BLUE }
+local text_frames = try_include("/boot/pps5-logo/text.lua")
 
 local function draw_text_mark(frame)
-    local gap = frame < 19 and (19 - frame) // 3 or 0
-    for row = 6, 16 do write(24, row, string.rep(" ", 32)) end
-    for _, fragment in ipairs(text_fragments) do
-        for _, segment in ipairs(fragment.rows) do
-            screen.setcursor(segment[1] + fragment.spin * gap, segment[2])
-            if color.isEnabled() then
-                printc(color.escape(color.BLACK, fragment.color))
-                printc(string.rep(" ", segment[3]) .. core.KEYSTR_CSI .. "0m")
-            else
-                printc(string.rep("*", segment[3]))
+    for row, pixels in ipairs(text_frames[frame]) do
+        screen.setcursor(25, 7 + row)
+        local column = 1
+        while column <= #pixels do
+            local tone = pixels:sub(column, column)
+            local stop = column + 1
+            while pixels:sub(stop, stop) == tone do stop = stop + 1 end
+            local background = palette[tone]
+            if color.isEnabled() and background then
+                printc(color.escape(color.BLACK, background))
             end
+            local ink = background and not color.isEnabled() and "#" or " "
+            printc(string.rep(ink, stop - column))
+            if color.isEnabled() and background then printc(core.KEYSTR_CSI .. "0m") end
+            column = stop
         end
     end
     if frame >= 14 then write(37, 18, "P P S 5") end
 end
 
 local function splash()
-    if splash_shown then return end
+    if splash_shown or not text_frames then return end
     splash_shown = true
-    local graphics_allowed = gfx and gfx.term_putimage
-        and (loader.getenv("loader_gfx") or "yes"):lower() ~= "no"
-    if graphics_allowed and core.isUEFIBoot() and not core.isFramebufferConsole()
-        and loader.getenv("efi_max_resolution") == "1x1" then
-        loader.setenv("efi_max_resolution", "1024x768")
-        loader.perform("efi-autoresizecons")
-    end
     screen.clear()
-    local framebuffer = graphics_allowed and (core.isUEFIBoot() or core.isFramebufferConsole())
     local skipped = false
-    for frame = 1, 24 do
-        if framebuffer then
-            framebuffer = gfx.term_putimage(
-                string.format("/boot/pps5-logo/logo-%02d.png", frame), 20, 7, 60, 17, 2)
-            if not framebuffer then screen.clear() end
-        end
-        if not framebuffer then draw_text_mark(frame) end
+    for frame = 1, #text_frames do
+        draw_text_mark(frame)
         screen.defcursor()
-        for _ = 1, (frame == 24 and 23 or 3) do
+        for _ = 1, (frame == #text_frames and 23 or 3) do
             if io.ischar() then
                 read_key()
                 skipped = true
@@ -125,11 +113,7 @@ local function splash()
         end
         if skipped then break end
     end
-    if framebuffer then
-        gfx.term_putimage("/boot/pps5-logo/logo-01.png", 20, 7, 60, 17, 2)
-    else
-        for row = 6, 18 do write(24, row, string.rep(" ", 32)) end
-    end
+    for row = 8, 18 do write(25, row, string.rep(" ", 30)) end
 end
 
 local function choose(index)

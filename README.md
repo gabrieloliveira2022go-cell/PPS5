@@ -2,7 +2,7 @@
 
 Console independente para PC x86-64 e máquinas virtuais, baseado no FreeBSD 14.4. Inclui interface em português, perfis locais, favoritos, recordes e os jogos Rota Astral, Pulso Neon e Farol Prismático.
 
-O bootloader reproduz um emblema original com três formas em movimento. Uma tecla pula a animação. O instalador foi configurado para dispensar senhas obrigatórias e abrir o console com um usuário local comum. O SSH começa desativado.
+O bootloader exibe o emblema original em modo de texto. Ao abrir a interface gráfica, o emblema aparece em cores completas. Uma tecla pula a animação. O instalador foi configurado para dispensar senhas obrigatórias e abrir o console com um usuário local comum. O SSH começa desativado.
 
 ## Experimentar
 
@@ -16,7 +16,7 @@ Use PowerShell 7, Node.js, curl e GNU xorriso. Coloque o xorriso no PATH ou info
 
 Se já tiver a mídia oficial, coloque-a em `cache/freebsd-disc1.iso`. Se os pacotes fixados tiverem saído do espelho, extraia `/pps5/packages` da ISO da release anterior para `cache/packages`. O script verifica esse cache antes de baixar.
 
-Para gerar novamente os quadros da logo, execute `./boot/render-logo.ps1 -Destination boot/frames` a partir da raiz. Para testar a lógica da interface, execute `node tools/check-console.cjs`.
+Para gerar novamente a logo, execute `./boot/render-logo.ps1`, `npm --prefix tools install` e `node tools/export-logo.cjs` a partir da raiz. Para testar a lógica da interface, execute `node tools/check-console.cjs`.
 
 ## Estado
 

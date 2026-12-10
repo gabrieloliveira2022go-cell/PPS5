@@ -17,7 +17,7 @@ install -m 644 "$payload/install.sh" "$payload/pps5" "$payload/PPS5.html" "$payl
 install -m 755 "$payload/pps5-setup" "$commands/"
 install -m 644 /boot/lua/local.lua "$target/boot/lua/local.lua"
 install -d -m 755 "$target/boot/pps5-logo"
-install -m 644 /boot/pps5-logo/logo-*.png "$target/boot/pps5-logo/"
+install -m 644 /boot/pps5-logo/text.lua "$target/boot/pps5-logo/"
 sh "$payload/configure-login.sh" "$target"
 
 if ! sh "$payload/install-offline.sh" "$target" "$payload/packages"; then

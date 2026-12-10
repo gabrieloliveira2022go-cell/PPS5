@@ -1,6 +1,6 @@
 # PPS5
 
-O PPS5 é um sistema de console independente para PCs x86-64 e máquinas virtuais. Usa o FreeBSD 14.4 como base e abre uma interface em português com jogos próprios, controle compatível com o Firefox e perfis locais.
+O PPS5 é um sistema de console independente para PCs x86-64 e máquinas virtuais. Usa o FreeBSD 14.4 como base e abre uma interface em português com jogos próprios, suporte a controles no Firefox e perfis locais.
 
 [Baixar a ISO e o arquivo SHA-256](https://github.com/gabrieloliveira2022go-cell/PPS5/releases/tag/v0.4.1) · [Guia de instalação e recuperação](installer/LEIA-ME.md)
 
@@ -8,7 +8,7 @@ O PPS5 é um sistema de console independente para PCs x86-64 e máquinas virtuai
 
 ## O que vem no sistema
 
-- Bootloader próprio com logo animada, início automático, menu avançado do FreeBSD, manutenção e vídeo de emergência.
+- Interface de boot própria com logo animada, início automático, menu avançado do FreeBSD, manutenção e vídeo de emergência.
 - Instalação offline com vídeo básico para BIOS e UEFI. O console inicia na conta local `pps5`, sem senha obrigatória. O SSH vem desativado.
 - Biblioteca com favoritos, recordes e tempo de jogo por perfil. O menu rápido permite pausar, reiniciar, ajustar o som e escurecer a tela.
 - Rota Astral, um jogo de nave com obstáculos e coleta. Pulso Neon, um jogo de rebater a bola. Farol Prismático, um jogo de ativar sinalizadores antes do tempo acabar.

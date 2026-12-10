@@ -2,7 +2,7 @@
 
 O PPS5 é um sistema de console independente para PCs x86-64 e máquinas virtuais. Usa o FreeBSD 14.4 como base e abre uma interface em português com jogos próprios, suporte a controles no Firefox e perfis locais.
 
-[Baixar a ISO e o arquivo SHA-256](https://github.com/gabrieloliveira2022go-cell/PPS5/releases/tag/v0.4.1) · [Guia de instalação e recuperação](installer/LEIA-ME.md) · [Quadro público de acompanhamento](https://github.com/users/gabrieloliveira2022go-cell/projects/1)
+[Baixar a ISO e o arquivo SHA-256](https://github.com/gabrieloliveira2022go-cell/PPS5/releases/tag/v0.4.2) · [Guia de instalação e recuperação](installer/LEIA-ME.md) · [Quadro público de acompanhamento](https://github.com/users/gabrieloliveira2022go-cell/projects/1)
 
 ![Tela inicial do PPS5 com o jogo Rota Astral em destaque](docs/screenshots/tela-inicial.png)
 
@@ -22,7 +22,7 @@ As capturas da interface foram feitas no navegador. O menu de boot foi capturado
 
 ## Instalar ou experimentar
 
-Para instalar em uma VM, use 4 GB de RAM, anexe a ISO como CD/DVD e escolha **Iniciar instalador**. Selecione um disco virtual vazio, conclua a instalação, ejete a ISO e reinicie.
+Para instalar em uma VM, use 4 GB de RAM e um disco virtual vazio de 12 GB ou mais. Anexe a ISO como CD/DVD, escolha **Iniciar instalador**, conclua a instalação, ejete a ISO e reinicie.
 
 Para abrir a interface direto no navegador, use `app/PPS5.html`. As setas movem o foco, Enter confirma, Esc volta e Home abre o menu rápido. Controles com mapeamento padrão também podem navegar e jogar.
 
@@ -40,7 +40,7 @@ Para gerar novamente a logo, execute `./boot/render-logo.ps1`, `npm --prefix too
 
 ## Validação e licenças
 
-O menu de boot foi verificado em máquinas virtuais BIOS e UEFI. A interface e os três jogos passaram pelos testes do projeto. A aceleração em GPUs físicas ainda aguarda validação.
+O menu de boot foi verificado em máquinas virtuais BIOS e UEFI. Em uma VM BIOS com disco vazio, a instalação offline e a verificação das dependências foram concluídas. A interface e os três jogos passaram pelos testes do projeto no navegador. O primeiro login gráfico em VM e a aceleração em GPUs físicas ainda aguardam validação.
 
 O FreeBSD, o Firefox e os demais componentes de terceiros mantêm seus avisos e licenças. Consulte o arquivo `/COPYRIGHT` na ISO e os avisos dos respectivos pacotes.
 

@@ -1,4 +1,4 @@
-# PPS5 0.4.1
+# PPS5 0.4.2
 
 ISO de instalação para PC x86-64 e máquina virtual, com FreeBSD 14.4 e um ambiente original de console. A mídia inclui a base e os pacotes gráficos para instalar sem internet.
 

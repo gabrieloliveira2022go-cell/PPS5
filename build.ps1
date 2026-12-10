@@ -1,4 +1,4 @@
-param([string]$Xorriso = 'xorriso', [string]$Output = 'dist/PPS5-0.3.2-amd64.iso')
+param([string]$Xorriso = 'xorriso', [string]$Output = 'dist/PPS5-0.4.0-amd64.iso')
 $ErrorActionPreference = 'Stop'
 Push-Location $PSScriptRoot
 try {
@@ -24,7 +24,7 @@ try {
 
     $payload = 'cache/payload'
     Copy-Item -LiteralPath app/PPS5.html,app/server.py -Destination $payload -Force
-    foreach ($name in @('configure-login.sh','console-login.sh','deploy-console.sh','install-offline.sh','install.sh','LEIA-ME.md','pps5','pps5-setup')) {
+    foreach ($name in @('configure-login.sh','console-login.sh','deploy-console.sh','deploy-video.sh','install-offline.sh','install.sh','LEIA-ME.md','pps5','pps5-setup','pps5-video','pps5_video','pps5-safe-efi.conf','pps5-safe-bios.conf','pps5-nvidia.conf')) {
         Copy-Item -LiteralPath "installer/$name" -Destination $payload -Force
     }
     if (-not (Test-Path -LiteralPath 'cache/startbsdinstall.original')) {
@@ -34,7 +34,7 @@ try {
         Invoke-IsoTool -osirrox on -indev $base -extract /usr/libexec/bsdinstall/auto cache/bsdinstall-auto.original
     }
     $menu = [IO.File]::ReadAllText((Resolve-Path 'cache/startbsdinstall.original'))
-    $menu = $menu.Replace('FreeBSD Installer','PPS5 0.3.2 - FreeBSD 14.4').Replace('Welcome to FreeBSD!','Welcome to PPS5!')
+    $menu = $menu.Replace('FreeBSD Installer','PPS5 0.4.0 - FreeBSD 14.4').Replace('Welcome to FreeBSD!','Welcome to PPS5!')
     $menu = $menu.Replace('Installation of FreeBSD complete! Would you like to reboot into the installed system now?', 'Installation complete. Remove the ISO and reboot to open the PPS5 console. Reboot now?')
     [IO.File]::WriteAllText((Join-Path $PWD 'cache/startbsdinstall.pps5'), $menu)
 

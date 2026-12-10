@@ -1,0 +1,30 @@
+#!/bin/sh
+
+# PROVIDE: pps5_video
+# REQUIRE: kld
+# BEFORE: LOGIN
+
+. /etc/rc.subr
+
+name=pps5_video
+rcvar=pps5_video_enable
+start_cmd=pps5_video_start
+stop_cmd=:
+
+pps5_video_start() {
+    [ "$(kenv -q pps5.safe_video)" != YES ] || return 0
+    case "$pps5_video_driver" in
+        i915kms|amdgpu|radeonkms|nvidia-modeset)
+            if ! kldstat -q -n "$pps5_video_driver.ko"; then
+                kldload "/boot/modules/$pps5_video_driver.ko" ||
+                    warn "PPS5: falha ao carregar $pps5_video_driver. O modo básico continua disponível."
+            fi
+            ;;
+        *) warn "PPS5: perfil de vídeo desconhecido" ;;
+    esac
+}
+
+load_rc_config "$name"
+: "${pps5_video_enable:=NO}"
+: "${pps5_video_driver:=basic}"
+run_rc_command "$1"

@@ -5,12 +5,53 @@ if [ "$(id -u)" -eq 0 ]; then
     printf '%s\n' 'Abra o PPS5 com seu usuário comum.' >&2
     exit 1
 fi
-if [ -z "${DISPLAY:-}" ]; then
-    export PPS5_STARTX=yes
-    exec /usr/local/bin/startx /usr/local/bin/pps5 --
+umask 077
+if [ "${1:-}" = --safe-video ] || [ "$(kenv -q pps5.safe_video)" = YES ]; then
+    export PPS5_SAFE_VIDEO=yes
 fi
 
-umask 077
+start_safe_x() {
+    export PPS5_SAFE_VIDEO=yes
+    case "$(sysctl -n machdep.bootmethod)" in
+        UEFI) config=pps5-safe-efi.conf ;;
+        *) config=pps5-safe-bios.conf ;;
+    esac
+    /usr/local/bin/startx /usr/local/bin/pps5 -- -config "$config"
+}
+
+if [ -z "${DISPLAY:-}" ]; then
+    if [ "${PPS5_STARTX:-}" = yes ]; then
+        printf '%s\n' 'A sessão gráfica não recebeu o DISPLAY.' >&2
+        exit 1
+    fi
+    x_state=$(mktemp -d "${TMPDIR:-/tmp}/pps5-x.XXXXXXXX")
+    trap 'rm -f "$x_state/ready"; rmdir "$x_state"' EXIT
+    trap 'exit 1' HUP INT TERM
+    export PPS5_STARTX=yes PPS5_X_READY="$x_state/ready"
+    if [ "${PPS5_SAFE_VIDEO:-}" = yes ]; then
+        start_safe_x
+        exit
+    fi
+    set --
+    if kldstat -q -n nvidia-modeset.ko; then
+        set -- -config pps5-nvidia.conf
+    fi
+    status=0
+    /usr/local/bin/startx /usr/local/bin/pps5 -- "$@" || status=$?
+    if [ ! -f "$PPS5_X_READY" ]; then
+        printf '%s\n' 'Falha ao abrir o vídeo. Tentando o modo de emergência.' >&2
+        start_safe_x
+        exit
+    fi
+    exit "$status"
+fi
+if [ "${PPS5_STARTX:-}" = yes ] && [ -n "${PPS5_X_READY:-}" ]; then
+    : > "$PPS5_X_READY"
+fi
+if [ "${PPS5_SAFE_VIDEO:-}" = yes ]; then
+    export LIBGL_ALWAYS_SOFTWARE=1 MOZ_WEBRENDER=0
+fi
+
 state_dir="$HOME/.local/share/pps5"
 mkdir -p "$state_dir/firefox"
 run_dir=$(mktemp -d "${TMPDIR:-/tmp}/pps5.XXXXXXXX")

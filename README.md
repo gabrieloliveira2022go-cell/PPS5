@@ -10,6 +10,8 @@ Abra `app/PPS5.html` em um navegador. Use as setas, Enter e Esc. A tecla Home ab
 
 Para instalar em uma máquina virtual, anexe a ISO como CD/DVD, use um disco virtual vazio e escolha **Iniciar instalador**. O guia está em [installer/LEIA-ME.md](installer/LEIA-ME.md).
 
+O PPS5 inclui vídeo básico para BIOS e UEFI e perfis opcionais de aceleração para GPUs Intel, AMD e NVIDIA. Veja os [comandos de configuração e recuperação](installer/LEIA-ME.md#aceleração-gráfica).
+
 ## Compilar no Windows
 
 Use PowerShell 7, Node.js, curl e GNU xorriso. Coloque o xorriso no PATH ou informe o caminho completo ao executar `./build.ps1 -Xorriso <path>`. O script baixa a base oficial e os pacotes fixados no catálogo, valida as somas e cria a imagem em `dist/`.

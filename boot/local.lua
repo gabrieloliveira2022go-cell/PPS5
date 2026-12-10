@@ -15,6 +15,7 @@ local items = {
     { "Opcoes avancadas", "Abre o menu FreeBSD com opcoes de kernel e boot." },
     { "Prompt do carregador", "Abre a linha de comando do bootloader." },
     { "Reiniciar", "Reinicia o computador." },
+    { "Video de emergencia", "Inicia o PPS5 com o driver de video basico." },
 }
 
 local function write(x, y, value, style)
@@ -41,9 +42,9 @@ local function draw(selected)
         local line = string.format(" %s  %02d   %-54s", active and ">" or " ", index, item[1])
         write(7, 8 + index * 2, line, active and "active" or nil)
     end
-    write(7, 20, items[selected][2])
+    write(7, 21, items[selected][2])
     write(5, 22, string.rep("-", 70), "accent")
-    write(5, 23, "[J/K] Mover   [Enter] Confirmar   [1-5] Atalho   [Esc] Prompt")
+    write(5, 23, "[J/K] Mover   [Enter] Confirmar   [1-6] Atalho   [Esc] Prompt")
 end
 
 local function read_key()
@@ -118,7 +119,8 @@ end
 
 local function choose(index)
     screen.defcursor()
-    if index == 1 or index == 2 then
+    if index == 1 or index == 2 or index == 6 then
+        if index == 6 then loader.setenv("pps5.safe_video", "YES") end
         core.setSingleUser(index == 2)
         core.boot()
     elseif index == 3 then
@@ -157,7 +159,7 @@ local function pps5_run()
                 return choose(selected)
             elseif key == 27 then
                 return choose(4)
-            elseif type(key) == "number" and key >= 49 and key <= 53 then
+            elseif type(key) == "number" and key >= 49 and key <= 48 + #items then
                 return choose(key - 48)
             elseif key == "up" or key == "down" or key == 107 or key == 106 then
                 local movement = (key == "up" or key == 107) and -1 or 1

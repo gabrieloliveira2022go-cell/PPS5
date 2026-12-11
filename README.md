@@ -27,7 +27,7 @@ Para instalar em uma VM, use 4 GB de RAM e um disco virtual vazio de 12 GB ou ma
 
 Na ISO, **Experimentar modo Live** abre um terminal temporário sem pedir usuário ou senha. Digite `exit` para voltar ao menu da ISO. Instale o PPS5 para usar a interface gráfica, os jogos e a Steam.
 
-Para abrir a interface direto no navegador, use `app/PPS5.html`. As setas movem o foco, Enter confirma, Esc volta e Home abre o menu rápido. Controles com mapeamento padrão também podem navegar e jogar.
+No console, as setas movem o foco, Enter confirma, Esc volta e Home abre o menu rápido. Controles com mapeamento padrão também podem navegar e jogar.
 
 No sistema instalado, `pps5-video status` mostra as GPUs detectadas. Veja o [guia de aceleração gráfica](installer/LEIA-ME.md#aceleração-gráfica) para escolher um driver e recuperar o vídeo.
 
@@ -35,11 +35,11 @@ No sistema instalado, `pps5-video status` mostra as GPUs detectadas. Veja o [gui
 
 O bootloader é escrito em Lua. A sessão gráfica usa Xorg, Openbox, Firefox em modo quiosque e um servidor Python que serve a interface localmente. A interface e os jogos são escritos em HTML, CSS e JavaScript.
 
-No Windows, use PowerShell 7, Node.js, curl e GNU xorriso. Execute `./build.ps1` ou informe o caminho do xorriso com `./build.ps1 -Xorriso <path>`. O script baixa a base oficial e os pacotes fixados no catálogo, verifica as somas e cria a ISO em `dist/`.
+No Windows, use PowerShell 7, Node.js, curl e GNU xorriso. Execute `./build.ps1` ou informe o caminho do xorriso com `./build.ps1 -Xorriso <path>`. O script verifica as somas da base oficial, dos pacotes fixados no catálogo e da interface da versão publicada antes de criar a ISO em `dist/`.
 
 Se já tiver a mídia oficial, coloque-a em `cache/freebsd-disc1.iso`. Se os pacotes fixados tiverem saído do espelho, extraia `/pps5/packages` da ISO da release anterior para `cache/packages`. O script verifica esse cache antes de baixar.
 
-Para gerar novamente a logo, execute `./boot/render-logo.ps1`, `npm --prefix tools install` e `node tools/export-logo.cjs` a partir da raiz. Para testar a lógica da interface, execute `node tools/check-console.cjs`.
+Para gerar novamente a animação de boot, execute `./boot/render-logo.ps1`, `npm --prefix tools install` e `node tools/export-logo.cjs cache/boot.gif` a partir da raiz. Depois de compilar a ISO, execute `node tools/check-console.cjs` para testar a lógica da interface.
 
 ## Validação e licenças
 

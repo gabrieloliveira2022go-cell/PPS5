@@ -22,8 +22,19 @@ try {
     node tools/fetch-packages.cjs cache/packages
     if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
+    $ui = 'cache/console-ui.html'
+    $uiUrl = 'https://raw.githubusercontent.com/gabrieloliveira2022go-cell/PPS5/v0.5.1/app/PPS5.html'
+    $uiHash = 'a5a5968b076f4d7d714a075265c720194cc603d54832165d5a3710ccea0e5415'
+    if (-not (Test-Path -LiteralPath $ui) -or (Get-FileHash -LiteralPath $ui).Hash -ine $uiHash) {
+        curl.exe -fLsS --retry 2 -o "$ui.part" $uiUrl
+        if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+        if ((Get-FileHash -LiteralPath "$ui.part").Hash -ine $uiHash) { throw 'A interface não corresponde ao SHA-256 da versão publicada.' }
+        Move-Item -LiteralPath "$ui.part" -Destination $ui -Force
+    }
+
     $payload = 'cache/payload'
-    Copy-Item -LiteralPath app/PPS5.html,app/server.py -Destination $payload -Force
+    Copy-Item -LiteralPath $ui -Destination "$payload/PPS5.html" -Force
+    Copy-Item -LiteralPath app/server.py -Destination $payload -Force
     foreach ($name in @('configure-login.sh','console-login.sh','deploy-console.sh','deploy-video.sh','install-offline.sh','install.sh','live-console.sh','LEIA-ME.md','pps5','pps5-setup','pps5-steam','pps5-steam-setup','pps5-video','pps5_video','pps5-safe-efi.conf','pps5-safe-bios.conf','pps5-nvidia.conf')) {
         Copy-Item -LiteralPath "installer/$name" -Destination $payload -Force
     }

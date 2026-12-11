@@ -54,6 +54,7 @@ main{min-width:0;padding:30px clamp(23px,4vw,58px) 28px}.hero{min-height:clamp(3
 <div class="tiles" id="tiles"></div>
 <p id="empty" class="muted" hidden>Marque um jogo como favorito no Início para encontrá-lo aqui.</p>
 </div>
+<div id="steamSection" class="settings-row" hidden><div><strong>Steam</strong><p id="steamStatus" aria-live="polite">Verificando a instalação…</p></div><button id="steamLaunch" class="secondary" disabled>Abrir Steam</button></div>
 </section>
 <section id="profiles" class="settings" hidden>
 <h1>Perfis</h1>
@@ -79,7 +80,7 @@ main{min-width:0;padding:30px clamp(23px,4vw,58px) 28px}.hero{min-height:clamp(3
 <div class="touch-controls" aria-label="Controles por toque"><button class="secondary" data-move="ArrowLeft" aria-label="Esquerda">←</button><button class="secondary" data-move="ArrowUp" aria-label="Cima">↑</button><button class="secondary" data-move="ArrowDown" aria-label="Baixo">↓</button><button class="secondary" data-move="ArrowRight" aria-label="Direita">→</button></div>
 </section>
 </main>
-<footer class="bottom"><span><kbd>↑ ↓ ← →</kbd> Mover</span><span><kbd>Enter</kbd> Confirmar</span><span><kbd>Esc</kbd> Voltar</span><span><kbd>Home</kbd> Menu rápido</span><span>PPS5 · 0.4.2</span></footer>
+<footer class="bottom"><span><kbd>↑ ↓ ← →</kbd> Mover</span><span><kbd>Enter</kbd> Confirmar</span><span><kbd>Esc</kbd> Voltar</span><span><kbd>Home</kbd> Menu rápido</span><span>PPS5 · 0.5.0</span></footer>
 </div>
 <dialog id="quickDialog" aria-labelledby="quickTitle"><h2 id="quickTitle">Menu rápido</h2><p id="quickStatus" class="muted"></p><div class="quick-actions"><button class="primary" id="quickClose">Fechar menu</button><button class="secondary" id="quickRestart" hidden>Reiniciar partida</button><button class="secondary" id="quickLibrary">Abrir biblioteca</button><button class="secondary" id="quickSound">Desligar efeitos sonoros</button><button class="secondary" id="quickStandby">Escurecer tela</button></div></dialog>
 <div class="standby" id="standby" hidden><button class="secondary" id="wake">Reativar tela</button></div>
@@ -353,6 +354,34 @@ function gameAction(index) {
   const action = screen === "library" || index === selected ? "Jogar " : "Selecionar ";
   return action + games[index].name;
 }
+const steamLocal = window.location?.origin === "http://127.0.0.1:4055";
+const steamButton = element("steamLaunch");
+const steamMessages = {
+  unavailable: "Ative com pps5-steam-setup no modo de manutenção.",
+  ready: "No primeiro uso, a Steam baixa o cliente pela internet.",
+  running: "Steam em execução. Feche o cliente para voltar ao PPS5.",
+  failed: "A Steam não iniciou. Consulte ~/.local/share/pps5/steam.log.",
+  blocked: "Abra a Steam pela conta local de jogos sem acesso administrativo."
+};
+let steamTimer;
+async function updateSteam(method = "GET") {
+  clearTimeout(steamTimer);
+  steamButton.disabled = true;
+  try {
+    const reply = await fetch("/api/steam", { method });
+    if (!reply.ok) throw new Error("Steam");
+    const { state } = await reply.json();
+    element("steamStatus").textContent = steamMessages[state];
+    steamButton.disabled = !["ready", "failed"].includes(state);
+    if (state === "running" && screen === "library") {
+      steamTimer = setTimeout(updateSteam, 2000);
+    }
+  } catch {
+    element("steamStatus").textContent = "O serviço local da Steam está indisponível.";
+    steamButton.disabled = false;
+  }
+}
+steamButton.addEventListener("click", () => updateSteam("POST"));
 function show(target, focus = true) {
   screen = target;
   element("lobby").hidden = target !== "home" && target !== "library";
@@ -362,6 +391,8 @@ function show(target, focus = true) {
   element("game").hidden = target !== "game";
   element("collection").classList.toggle("library", target === "library");
   element("filter").hidden = target !== "library";
+  element("steamSection").hidden = !steamLocal || target !== "library";
+  if (steamLocal && target === "library") updateSteam();
   element("collectionTitle").textContent = target === "library" ? "Biblioteca de jogos" : "Seus jogos";
   nav.forEach((button) => {
     if (button.dataset.screen === target) button.setAttribute("aria-current", "true");
@@ -749,7 +780,7 @@ const arrows = ["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"];
 function handleMenu(key) {
   const local = screen === "settings" ? [element("sound"), element("fullscreen")]
     : screen === "profiles" ? [...element("profileGrid").querySelectorAll("button"), element("profileName"), element("profileForm").querySelector("button")]
-    : screen === "library" ? [element("filter"), ...buttons]
+    : screen === "library" ? [element("filter"), ...buttons, ...(steamLocal ? [steamButton] : [])]
     : [element("play"), element("favorite"), ...buttons];
   const options = (quickDialog.open ? [...quickDialog.querySelectorAll("button")]
     : screen === "game" ? [element("resume"), element("leave"), element("quick")]

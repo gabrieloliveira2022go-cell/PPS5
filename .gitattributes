@@ -2,6 +2,8 @@
 *.lua text eol=lf
 installer/pps5 text eol=lf
 installer/pps5-setup text eol=lf
+installer/pps5-steam text eol=lf
+installer/pps5-steam-setup text eol=lf
 installer/pps5-video text eol=lf
 installer/pps5_video text eol=lf
 installer/local.post-configure text eol=lf

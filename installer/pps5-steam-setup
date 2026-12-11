@@ -1,0 +1,31 @@
+#!/bin/sh
+set -eu
+
+if [ "$(uname -s)" != FreeBSD ] || [ "$(uname -m)" != amd64 ] || [ "$(id -u)" -ne 0 ]; then
+    printf '%s\n' 'Execute pps5-steam-setup como root no PPS5 (FreeBSD amd64).' >&2
+    exit 1
+fi
+
+set -- linux-rl9 linux-steam-utils
+if pkg info -e nvidia-driver-470; then
+    set -- "$@" linux-nvidia-libs-470
+elif pkg info -e nvidia-driver; then
+    set -- "$@" linux-nvidia-libs
+fi
+pkg install -r FreeBSD "$@"
+pkg info -e linux-steam-utils
+
+sysrc linux_enable=YES linux_mounts_enable=YES
+case " $(sysrc -n kld_list 2>/dev/null || :) " in
+    *' nullfs '*) ;;
+    *) sysrc kld_list+=nullfs ;;
+esac
+
+config=/etc/sysctl.conf.local
+marker='# PPS5 Steam (Linuxulator)'
+if ! grep -Fqx "$marker" "$config" 2>/dev/null; then
+    printf '\n%s\n%s\n%s\n%s\n' "$marker" \
+        'security.bsd.unprivileged_chroot=1' 'vfs.usermount=1' \
+        'compat.linux.use_real_ifnames=1' >> "$config"
+fi
+printf '%s\n' 'Reinicie o PPS5 e abra Biblioteca → Steam. O primeiro uso baixa o cliente.'

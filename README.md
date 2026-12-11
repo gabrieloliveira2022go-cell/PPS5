@@ -2,7 +2,9 @@
 
 O PPS5 é um sistema de console independente para PCs x86-64 e máquinas virtuais. Usa o FreeBSD 14.4 como base e abre uma interface em português com jogos próprios, suporte a controles no Firefox e perfis locais.
 
-[Baixar a ISO e o arquivo SHA-256](https://github.com/gabrieloliveira2022go-cell/PPS5/releases/tag/v0.5.1) · [Guia de instalação e recuperação](installer/LEIA-ME.md) · [Quadro público de acompanhamento](https://github.com/users/gabrieloliveira2022go-cell/projects/1)
+**[Baixar PPS5 0.5.1 (.iso)](https://github.com/gabrieloliveira2022go-cell/PPS5/releases/download/v0.5.1/PPS5-0.5.1-amd64.iso)**
+
+[Ver versão e SHA-256](https://github.com/gabrieloliveira2022go-cell/PPS5/releases/tag/v0.5.1) · [Guia de instalação e recuperação](installer/LEIA-ME.md) · [Quadro público de acompanhamento](https://github.com/users/gabrieloliveira2022go-cell/projects/1)
 
 ![Tela inicial do PPS5 com o jogo Rota Astral em destaque](docs/screenshots/tela-inicial.png)
 

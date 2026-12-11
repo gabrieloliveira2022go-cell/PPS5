@@ -2,7 +2,7 @@
 
 O PPS5 é um sistema de console independente para PCs x86-64 e máquinas virtuais. Usa o FreeBSD 14.4 como base e abre uma interface em português com jogos próprios, suporte a controles no Firefox e perfis locais.
 
-[Baixar a ISO e o arquivo SHA-256](https://github.com/gabrieloliveira2022go-cell/PPS5/releases/tag/v0.4.2) · [Guia de instalação e recuperação](installer/LEIA-ME.md) · [Quadro público de acompanhamento](https://github.com/users/gabrieloliveira2022go-cell/projects/1)
+[Baixar a ISO e o arquivo SHA-256](https://github.com/gabrieloliveira2022go-cell/PPS5/releases/tag/v0.5.0) · [Guia de instalação e recuperação](installer/LEIA-ME.md) · [Quadro público de acompanhamento](https://github.com/users/gabrieloliveira2022go-cell/projects/1)
 
 ![Tela inicial do PPS5 com o jogo Rota Astral em destaque](docs/screenshots/tela-inicial.png)
 
@@ -13,6 +13,7 @@ O PPS5 é um sistema de console independente para PCs x86-64 e máquinas virtuai
 - Biblioteca com favoritos, recordes e tempo de jogo por perfil. O menu rápido permite pausar, reiniciar, ajustar o som e escurecer a tela.
 - Rota Astral, um jogo de nave com obstáculos e coleta. Pulso Neon, um jogo de rebater a bola. Farol Prismático, um jogo de ativar sinalizadores antes do tempo acabar.
 - Perfis opcionais de aceleração para GPUs Intel, AMD e NVIDIA. A instalação dos drivers requer internet, e a compatibilidade depende do modelo.
+- Atalho para abrir a Steam pela Biblioteca. A configuração usa a camada de compatibilidade Linux do FreeBSD e requer internet. [Configurar a Steam](installer/LEIA-ME.md#steam)
 
 | Rota Astral em jogo | Menu de boot em BIOS |
 | --- | --- |

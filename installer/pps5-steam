@@ -1,0 +1,20 @@
+#!/bin/sh
+set -eu
+
+case " $(id -Gn) " in
+    *' wheel '*) printf '%s\n' 'Use a Steam pela conta local de jogos, sem acesso administrativo.' >&2; exit 1 ;;
+esac
+[ "$(id -u)" -ne 0 ] || exit 1
+
+if [ "$(sysctl -nq kern.features.linux64)" != 1 ] ||
+   [ "$(sysctl -nq security.bsd.unprivileged_chroot)" != 1 ] ||
+   [ "$(sysctl -nq vfs.usermount)" != 1 ] ||
+   [ "$(sysctl -nq compat.linux.use_real_ifnames)" != 1 ]; then
+    printf '%s\n' 'Execute pps5-steam-setup em manutenção e reinicie o PPS5.' >&2
+    exit 1
+fi
+
+if [ ! -x "$HOME/.steam/steam/ubuntu12_32/steam" ]; then
+    /usr/local/steam-utils/bin/lsu-bootstrap
+fi
+exec /usr/local/bin/steam

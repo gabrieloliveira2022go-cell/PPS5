@@ -18,6 +18,8 @@ install -m 644 "$payload/deploy-video.sh" "$payload/pps5-video" "$payload/pps5_v
     "$payload/pps5-safe-efi.conf" "$payload/pps5-safe-bios.conf" "$payload/pps5-nvidia.conf" "$staged/"
 sh "$payload/deploy-video.sh" "$target" "$payload"
 install -m 755 "$payload/pps5-setup" "$commands/"
+install -m 644 "$payload/pps5-steam" "$payload/pps5-steam-setup" "$staged/"
+install -m 755 "$payload/pps5-steam" "$payload/pps5-steam-setup" "$commands/"
 install -m 644 /boot/lua/local.lua "$target/boot/lua/local.lua"
 install -d -m 755 "$target/boot/pps5-logo"
 install -m 644 /boot/pps5-logo/text.lua "$target/boot/pps5-logo/"

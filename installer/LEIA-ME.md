@@ -1,4 +1,4 @@
-# PPS5 0.4.2
+# PPS5 0.5.0
 
 ISO de instalação para PC x86-64 e máquina virtual, com FreeBSD 14.4 e um ambiente original de console. A mídia inclui a base e os pacotes gráficos para instalar sem internet.
 
@@ -30,6 +30,17 @@ A instalação offline inclui os drivers básicos para UEFI e BIOS. Os perfis de
 | NVIDIA compatível com o driver 470 | `pps5-video setup nvidia-470` |
 
 `pps5-video setup auto` sugere o perfil padrão quando detecta uma única GPU Intel ou AMD. Para AMD antiga e para notebooks com vídeo híbrido, confira o modelo antes de escolher. As listas de modelos e drivers estão no [manual do FreeBSD](https://docs.freebsd.org/en/books/handbook/x11/#x-graphic-card-drivers).
+
+## Steam
+
+1. Conecte o PPS5 à internet. Se precisar de aceleração gráfica, configure primeiro o perfil da sua GPU.
+2. Abra **Modo de manutenção** no bootloader. No shell de root, monte o disco para escrita com `mount -uw /`. Se a rede já estiver configurada, inicie-a com `service netif start` e `service routing start`.
+3. Execute `pps5-steam-setup`, confirme a instalação dos pacotes e reinicie.
+4. Abra **Biblioteca** e selecione **Abrir Steam**. Aguarde o download inicial e entre com sua conta Steam.
+
+A configuração opcional usa Linuxulator e o pacote comunitário `linux-steam-utils`. Ela habilita montagem e chroot por usuários sem privilégios, conforme exigido pelo pacote. A conta local `pps5` executa o cliente. O componente web da Steam roda com o sandbox desativado nessa camada. A compatibilidade depende do hardware e do jogo. Consulte a [documentação do projeto de compatibilidade](https://github.com/shkhln/linuxulator-steam-utils).
+
+Se o cliente falhar, confira `~/.local/share/pps5/steam.log` na conta de jogos.
 
 ## Recuperação
 

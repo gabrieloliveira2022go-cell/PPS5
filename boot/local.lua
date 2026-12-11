@@ -24,8 +24,13 @@ end
 -- FreeBSD's video console reports its text dimensions even on a framebuffer.
 local columns = tonumber(loader.getenv("COLUMNS")) or 80
 local rows = tonumber(loader.getenv("LINES")) or 25
-local menu_x = math.max(0, math.floor((columns - 80) / 2))
-local menu_y = math.max(0, math.floor((rows - 25) / 2))
+local function centered_offset(available, occupied)
+    if available <= occupied then return 0 end
+    return (available - occupied) // 2
+end
+
+local menu_x = centered_offset(columns, 80)
+local menu_y = centered_offset(rows, 25)
 
 local function write(x, y, value, style)
     screen.setcursor(menu_x + x, menu_y + y)
@@ -83,8 +88,8 @@ end
 local splash_shown = false
 local palette = { r = color.RED, v = color.MAGENTA, b = color.BLUE }
 local text_frames = try_include("/boot/pps5-logo/text.lua")
-local mark_x = math.max(1, math.floor((columns - 30) / 2) + 1)
-local mark_y = math.max(1, math.floor((rows - 11) / 2) + 1)
+local mark_x = centered_offset(columns, 30) + 1
+local mark_y = centered_offset(rows, 11) + 1
 
 local function draw_text_mark(frame)
     for row, pixels in ipairs(text_frames[frame]) do

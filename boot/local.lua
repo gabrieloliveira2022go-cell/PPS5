@@ -17,6 +17,9 @@ local items = {
     { "Reiniciar", "Reinicia o computador." },
     { "Video de emergencia", "Inicia o PPS5 com o driver de video basico." },
 }
+if installer then
+    items[#items + 1] = { "Experimentar modo Live", "Abre uma sessao temporaria sem login ou senha." }
+end
 
 local function write(x, y, value, style)
     screen.setcursor(x, y)
@@ -40,11 +43,11 @@ local function draw(selected)
     for index, item in ipairs(items) do
         local active = index == selected
         local line = string.format(" %s  %02d   %-54s", active and ">" or " ", index, item[1])
-        write(7, 8 + index * 2, line, active and "active" or nil)
+        write(7, (installer and 6 or 8) + index * 2, line, active and "active" or nil)
     end
     write(7, 21, items[selected][2])
     write(5, 22, string.rep("-", 70), "accent")
-    write(5, 23, "[J/K] Mover   [Enter] Confirmar   [1-6] Atalho   [Esc] Prompt")
+    write(5, 23, string.format("[J/K] Mover   [Enter] Confirmar   [1-%d] Atalho   [Esc] Prompt", #items))
 end
 
 local function read_key()
@@ -119,8 +122,9 @@ end
 
 local function choose(index)
     screen.defcursor()
-    if index == 1 or index == 2 or index == 6 then
+    if index == 1 or index == 2 or index == 6 or (index == 7 and installer) then
         if index == 6 then loader.setenv("pps5.safe_video", "YES") end
+        if index == 7 then loader.setenv("pps5.live", "YES") end
         core.setSingleUser(index == 2)
         core.boot()
     elseif index == 3 then

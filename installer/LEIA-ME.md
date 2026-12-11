@@ -1,4 +1,4 @@
-# PPS5 0.5.0
+# PPS5 0.5.1
 
 ISO de instalação para PC x86-64 e máquina virtual, com FreeBSD 14.4 e um ambiente original de console. A mídia inclui a base e os pacotes gráficos para instalar sem internet.
 
@@ -8,6 +8,8 @@ ISO de instalação para PC x86-64 e máquina virtual, com FreeBSD 14.4 e um amb
 4. Use setas, Enter e Esc, ou um controle que o Firefox reconheça com mapeamento padrão. A tecla Home e o botão de menu do controle abrem o menu rápido. Alt+F4 fecha a sessão gráfica no Openbox. Ctrl+Alt+F2 troca para outro terminal virtual.
 
 ## Conteúdo
+
+Na ISO, escolha **Experimentar modo Live** no bootloader ou **Live System** no instalador. O modo Live abre um terminal temporário sem pedir usuário ou senha. Digite `exit` para voltar ao menu da ISO. A interface gráfica, os jogos e a Steam estão disponíveis no sistema instalado.
 
 A logo é animada antes de o menu de boot aparecer. Pressione uma tecla para pular a animação. O menu tem atalhos de 1 a 6, navegação com J e K e acesso ao prompt e ao menu avançado do FreeBSD. Espaço interrompe a contagem automática. No sistema instalado, a primeira opção passa a iniciar o PPS5.
 

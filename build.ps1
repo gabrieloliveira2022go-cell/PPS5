@@ -1,4 +1,4 @@
-param([string]$Xorriso = 'xorriso', [string]$Output = 'dist/PPS5-0.5.0-amd64.iso')
+param([string]$Xorriso = 'xorriso', [string]$Output = 'dist/PPS5-0.5.1-amd64.iso')
 $ErrorActionPreference = 'Stop'
 Push-Location $PSScriptRoot
 try {
@@ -24,7 +24,7 @@ try {
 
     $payload = 'cache/payload'
     Copy-Item -LiteralPath app/PPS5.html,app/server.py -Destination $payload -Force
-    foreach ($name in @('configure-login.sh','console-login.sh','deploy-console.sh','deploy-video.sh','install-offline.sh','install.sh','LEIA-ME.md','pps5','pps5-setup','pps5-steam','pps5-steam-setup','pps5-video','pps5_video','pps5-safe-efi.conf','pps5-safe-bios.conf','pps5-nvidia.conf')) {
+    foreach ($name in @('configure-login.sh','console-login.sh','deploy-console.sh','deploy-video.sh','install-offline.sh','install.sh','live-console.sh','LEIA-ME.md','pps5','pps5-setup','pps5-steam','pps5-steam-setup','pps5-video','pps5_video','pps5-safe-efi.conf','pps5-safe-bios.conf','pps5-nvidia.conf')) {
         Copy-Item -LiteralPath "installer/$name" -Destination $payload -Force
     }
     if (-not (Test-Path -LiteralPath 'cache/startbsdinstall.original')) {
@@ -34,8 +34,35 @@ try {
         Invoke-IsoTool -osirrox on -indev $base -extract /usr/libexec/bsdinstall/auto cache/bsdinstall-auto.original
     }
     $menu = [IO.File]::ReadAllText((Resolve-Path 'cache/startbsdinstall.original'))
-    $menu = $menu.Replace('FreeBSD Installer','PPS5 0.5.0 - FreeBSD 14.4').Replace('Welcome to FreeBSD!','Welcome to PPS5!')
+    $menu = $menu.Replace('FreeBSD Installer','PPS5 0.5.1 - FreeBSD 14.4').Replace('Welcome to FreeBSD!','Welcome to PPS5!')
     $menu = $menu.Replace('Installation of FreeBSD complete! Would you like to reboot into the installed system now?', 'Installation complete. Remove the ISO and reboot to open the PPS5 console. Reboot now?')
+    $resize = 'resizewin -z'
+    $liveChoice = '(?m)^(?<indent>[\t ]*)\$BSDDIALOG_CANCEL\)[\t ]*# Live System\r?\n[\t ]*exit 0'
+    $terminalChoice = '(?m)^\s*echo -n "Console type \[vt100\]: "\r?\n[\t ]*read TERM'
+    if (-not $menu.Contains($resize) -or [regex]::Matches($menu, $liveChoice).Count -ne 2 -or
+        [regex]::Matches($menu, $terminalChoice).Count -ne 1) { throw 'A opção Live do instalador diverge da versão esperada.' }
+    $liveFunctions = @'
+resizewin -z
+
+pps5_live() {
+    /bin/sh /pps5/live-console.sh
+    exec /bin/sh "$0" "$@"
+}
+
+if [ "$(kenv -q pps5.live)" = YES ]; then
+    kenv -u pps5.live
+    pps5_live "$@"
+fi
+'@
+    $menu = $menu.Replace($resize, $liveFunctions.Replace("`r`n", "`n"))
+    $menu = $menu.Replace('EXTERNAL_VTY_STARTED=1', 'export EXTERNAL_VTY_STARTED=1')
+    $menu = [regex]::Replace($menu, $terminalChoice, (@(
+        '\tif [ "$(kenv -q pps5.live)" != YES ]; then',
+        '\t\techo -n "Console type [vt100]: "',
+        '\t\tread TERM',
+        '\tfi'
+    ) -join "`n").Replace('\t', "`t"))
+    $menu = [regex]::Replace($menu, $liveChoice, ('${indent}$BSDDIALOG_CANCEL) # Live System' + "`n" + '${indent}    pps5_live "$@"'))
     [IO.File]::WriteAllText((Join-Path $PWD 'cache/startbsdinstall.pps5'), $menu)
 
     $auto = [IO.File]::ReadAllText((Resolve-Path 'cache/bsdinstall-auto.original'))

@@ -21,8 +21,14 @@ if installer then
     items[#items + 1] = { "Experimentar modo Live", "Abre uma sessao temporaria sem login ou senha." }
 end
 
+-- FreeBSD's video console reports its text dimensions even on a framebuffer.
+local columns = tonumber(loader.getenv("COLUMNS")) or 80
+local rows = tonumber(loader.getenv("LINES")) or 25
+local menu_x = math.max(0, math.floor((columns - 80) / 2))
+local menu_y = math.max(0, math.floor((rows - 25) / 2))
+
 local function write(x, y, value, style)
-    screen.setcursor(x, y)
+    screen.setcursor(menu_x + x, menu_y + y)
     if style == "accent" then
         printc(color.escape(color.YELLOW, color.DEFAULT, color.BRIGHT))
     elseif style == "active" then
@@ -77,10 +83,12 @@ end
 local splash_shown = false
 local palette = { r = color.RED, v = color.MAGENTA, b = color.BLUE }
 local text_frames = try_include("/boot/pps5-logo/text.lua")
+local mark_x = math.max(1, math.floor((columns - 30) / 2) + 1)
+local mark_y = math.max(1, math.floor((rows - 11) / 2) + 1)
 
 local function draw_text_mark(frame)
     for row, pixels in ipairs(text_frames[frame]) do
-        screen.setcursor(25, 7 + row)
+        screen.setcursor(mark_x, mark_y + row - 1)
         local column = 1
         while column <= #pixels do
             local tone = pixels:sub(column, column)
@@ -96,7 +104,10 @@ local function draw_text_mark(frame)
             column = stop
         end
     end
-    if frame >= 14 then write(37, 18, "P P S 5") end
+    if frame >= 14 then
+        screen.setcursor(mark_x + 11, mark_y + 10)
+        printc("P P S 5")
+    end
 end
 
 local function splash()
@@ -117,7 +128,6 @@ local function splash()
         end
         if skipped then break end
     end
-    for row = 8, 18 do write(25, row, string.rep(" ", 30)) end
 end
 
 local function choose(index)

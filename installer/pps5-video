@@ -21,6 +21,26 @@ display_devices() {
 }
 
 case "${1:-status}" in
+    preferred|resolution)
+        xrandr=/usr/local/bin/xrandr
+        [ -x "$xrandr" ] || fail 'O utilitário xrandr está indisponível.'
+        [ -n "${DISPLAY:-}" ] || fail 'Execute na sessão gráfica do PPS5.'
+        if [ "$1" = preferred ]; then
+            output=$("$xrandr" --query | awk '
+                $2 == "connected" { output = $1; count++ }
+                $2 == "disconnected" { output = "" }
+                output != "" && $1 ~ /^[0-9]+x[0-9]+/ && /\+/ { preferred = output }
+                END { if (count == 1) print preferred }
+            ')
+            [ -n "$output" ] || exit 0
+            exec "$xrandr" --output "$output" --preferred
+        fi
+        if [ "$#" -eq 1 ]; then
+            exec "$xrandr" --query
+        fi
+        [ "$#" -eq 3 ] || fail 'Uso: pps5-video resolution [SAIDA LARGURAxALTURA]'
+        exec "$xrandr" --output "$2" --mode "$3"
+        ;;
     status)
         pciconf -l | awk '/class=0x03[[:xdigit:]]{4}([[:space:]]|$)/'
         printf 'Perfil: %s (%s)\n' "$(sysrc -n pps5_video_driver 2>/dev/null || printf basico)" \
@@ -28,7 +48,7 @@ case "${1:-status}" in
         exit 0
         ;;
     setup|safe) [ "$(id -u)" -eq 0 ] || fail 'Execute como root no modo de manutenção.' ;;
-    *) fail 'Uso: pps5-video status | safe | setup [auto|intel|amd|amd-legacy|nvidia|nvidia-470]' ;;
+    *) fail 'Uso: pps5-video status | safe | resolution [SAIDA MODO] | setup [auto|intel|amd|amd-legacy|nvidia|nvidia-470]' ;;
 esac
 
 if [ "$1" = safe ]; then

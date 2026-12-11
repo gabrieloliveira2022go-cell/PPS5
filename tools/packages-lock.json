@@ -1188,6 +1188,12 @@
       "remote": "All/Hashed/dejavu-2.37_4~2$wtewyzy9.pkg",
       "checksum": "2$wtewyzy9d1e5awpnahnzbkggqcfikhu6e6xx7nwenji3wxznq7o45dcwriktfsbmw77ijxsn61wmu7d1zhmtxyyh9k3wmdcspti8z5b",
       "bytes": 2767492
+    },
+    {
+      "name": "xrandr-1.5.4.pkg",
+      "remote": "All/Hashed/xrandr-1.5.4~2$uezknywb.pkg",
+      "checksum": "2$uezknywbx4csqwrwak667riusmerehuycjquk7qh97cres8cocdo6zz1id3gomgwz7eukgmogqfcpe9ipgwdgkz6j98b49gqa76ynqy",
+      "bytes": 36865
     }
   ]
 }

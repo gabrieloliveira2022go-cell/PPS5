@@ -1,0 +1,16 @@
+body:has(.boot-intro:not([hidden])) {
+  overflow: hidden;
+}
+
+.boot-intro img {
+  display: block;
+  max-block-size: 92vh;
+  max-block-size: 92dvh;
+  object-fit: contain;
+}
+
+.stage {
+  width: min(100%, 1050px, max(260px, calc((100vh - 165px) * 2.087)));
+  width: min(100%, 1050px, max(260px, calc((100dvh - 165px) * 2.087)));
+  margin-inline: auto;
+}

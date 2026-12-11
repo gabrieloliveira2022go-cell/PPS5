@@ -20,7 +20,7 @@ for source in PPS5.html pps5 server.py pps5-steam pps5-steam-setup deploy-video.
 done
 
 env ASSUME_ALWAYS_YES=yes pkg bootstrap
-pkg install -y xorg-minimal xf86-video-scfb xf86-video-vesa openbox firefox python3
+pkg install -y xorg-minimal xf86-video-scfb xf86-video-vesa xrandr openbox firefox python3
 
 install -d -m 755 /usr/local/share/pps5
 install -m 644 "$source_dir/PPS5.html" /usr/local/share/pps5/PPS5.html

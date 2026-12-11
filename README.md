@@ -18,7 +18,7 @@ O PPS5 é um sistema de console independente para PCs x86-64 e máquinas virtuai
 | --- | --- |
 | ![Nave e obstáculos em Rota Astral](docs/screenshots/rota-astral.png) | ![Bootloader PPS5 com opção de vídeo de emergência](docs/screenshots/menu-de-boot.png) |
 
-As capturas da interface foram feitas no navegador. O menu de boot foi capturado em uma máquina virtual.
+A tela inicial foi capturada no PPS5 0.4.2 instalado em uma máquina virtual. A captura de Rota Astral foi feita no navegador, e a imagem do menu de boot é da VM.
 
 ## Instalar ou experimentar
 
@@ -40,7 +40,7 @@ Para gerar novamente a logo, execute `./boot/render-logo.ps1`, `npm --prefix too
 
 ## Validação e licenças
 
-O menu de boot foi verificado em máquinas virtuais BIOS e UEFI. Em uma VM BIOS com disco vazio, a instalação offline e a verificação das dependências foram concluídas. A interface e os três jogos passaram pelos testes do projeto no navegador. O primeiro login gráfico em VM e a aceleração em GPUs físicas ainda aguardam validação.
+O menu de boot foi verificado em máquinas virtuais BIOS e UEFI. Em uma VM BIOS com disco vazio, a instalação offline e a verificação das dependências foram concluídas. O PPS5 0.4.2 abriu a tela inicial nessa VM com o iniciador atualizado. A interface e os três jogos passaram pelos testes no navegador. A aceleração em GPUs físicas ainda aguarda validação.
 
 O FreeBSD, o Firefox e os demais componentes de terceiros mantêm seus avisos e licenças. Consulte o arquivo `/COPYRIGHT` na ISO e os avisos dos respectivos pacotes.
 

@@ -1,0 +1,1193 @@
+{
+  "repository": "https://pkg.freebsd.org/FreeBSD:14:amd64/quarterly/",
+  "packages": [
+    {
+      "name": "pkg-2.9.2.pkg",
+      "remote": "All/Hashed/pkg-2.9.2~2$opazak9x.pkg",
+      "checksum": "2$opazak9xta58izhnzofis6mxxexaz19pssosafqzd7u7tpe6q7gtp9iyzim3imi17sg7ptezchkiqbpzk3nj659h89fyi1415q6675d",
+      "bytes": 5965930
+    },
+    {
+      "name": "libXau-1.0.12.pkg",
+      "remote": "All/Hashed/libXau-1.0.12~2$3f9fdffc.pkg",
+      "checksum": "2$3f9fdffc91j5nase4gwz13hacyhig1ujfxp619suuhqz1j6uyj41zgzfsnghndd4fik71591fpua7ah34tyw6t8p6uzhdsg7jcjy88n",
+      "bytes": 13036
+    },
+    {
+      "name": "xorgproto-2025.1.pkg",
+      "remote": "All/Hashed/xorgproto-2025.1~2$jn447xwm.pkg",
+      "checksum": "2$jn447xwmjgbag1wd6k5bni8q8b7zy17po4ck9x1ykha87dqc17x7md1doesi4e6fzy9zqq94ug47ge5hkpsk4hwzoaydrkdo8hjmcbn",
+      "bytes": 248341
+    },
+    {
+      "name": "libXdmcp-1.1.5_1.pkg",
+      "remote": "All/Hashed/libXdmcp-1.1.5_1~2$w4wn78ax.pkg",
+      "checksum": "2$w4wn78axn1u71aphods41zpqcykqom44kkipu8z7rjbyo43ny5b8ier4mqudc7c1k756384id8mjbutomzyfeum8k7o3xf4xx9watqd",
+      "bytes": 17130
+    },
+    {
+      "name": "libxcb-1.17.0_1.pkg",
+      "remote": "All/Hashed/libxcb-1.17.0_1~2$oyfb3pyi.pkg",
+      "checksum": "2$oyfb3pyirb561fxfpxwbg5byp66tzgzaoqmkjre6ihwzo548fzdeugwwugkgnuxm618hft35x9z6q47wkh497k7r4jyyon4hq54mkay",
+      "bytes": 1176171
+    },
+    {
+      "name": "libX11-1.8.14_1,1.pkg",
+      "remote": "All/Hashed/libX11-1.8.14_1,1~2$gehu9jtu.pkg",
+      "checksum": "2$gehu9jtuebzphi8aaw5yqystdh7xm3pohhzwt9w1gmac7pkfemns6i58qwtajcpgrfn37qikonpppjdq6q7jb3cudspx8uexjyggmad",
+      "bytes": 1766347
+    },
+    {
+      "name": "libXext-1.3.7_1,1.pkg",
+      "remote": "All/Hashed/libXext-1.3.7_1,1~2$7dqc6qaf.pkg",
+      "checksum": "2$7dqc6qaf76uhfi49jeh9z8z5ys7hueukewsex8xemmyb4x786hxmqqdzminfdq8x698umsnmikcwwk6ioiqhx7skjsxg1ithyuca6kn",
+      "bytes": 102551
+    },
+    {
+      "name": "libICE-1.1.2_1,1.pkg",
+      "remote": "All/Hashed/libICE-1.1.2_1,1~2$c5jf5x1b.pkg",
+      "checksum": "2$c5jf5x1b8kuhkn5iqcjedkkc61n1nodin3arhbxjz4z19k4yis4rz7rfqz3cn3889q9fwfkpbrtpwqa9kzpap7it5f9ozju5fwdjjnn",
+      "bytes": 100645
+    },
+    {
+      "name": "libSM-1.2.6,1.pkg",
+      "remote": "All/Hashed/libSM-1.2.6,1~2$51ddhknb.pkg",
+      "checksum": "2$51ddhknbmqfh1mc1fkx11rzr4f9dixspyxt6frydyk56tkfxidxse5167gh4skrk8ki4pep7q7m9iy8xa8tjhpp8o5aqia5pwr5sfeb",
+      "bytes": 27191
+    },
+    {
+      "name": "libXt-1.3.1_1,1.pkg",
+      "remote": "All/Hashed/libXt-1.3.1_1,1~2$km5kfy1n.pkg",
+      "checksum": "2$km5kfy1nhrgsj6m67h97naxy6zbsyymi1eih7iatdmm319p5izb5mroq9da7t8eyt1fb6167ctf994nifiy9qiagj4pm7mxu3pr744b",
+      "bytes": 493226
+    },
+    {
+      "name": "libXmu-1.3.1,1.pkg",
+      "remote": "All/Hashed/libXmu-1.3.1,1~2$zeokp1wf.pkg",
+      "checksum": "2$zeokp1wfhta4img386383mf4gj8xcrhgzn3gp58dbshjy97jbadt1zhufcz4wde5tcs3tbbpk3qwriyqspf4j7ni9uuc3aa4ezhf1fn",
+      "bytes": 106908
+    },
+    {
+      "name": "xauth-1.1.5.pkg",
+      "remote": "All/Hashed/xauth-1.1.5~2$o5pqndby.pkg",
+      "checksum": "2$o5pqndby9zdjg91ybedixbsho5r5acyjd67mfduruxnr8btcb9os3dh1prd4yxaroefwgbzhscqfrs9x9cjbyg1er7eccfrm15mw13y",
+      "bytes": 24657
+    },
+    {
+      "name": "libXfixes-6.0.2_1.pkg",
+      "remote": "All/Hashed/libXfixes-6.0.2_1~2$fiippfmt.pkg",
+      "checksum": "2$fiippfmtsdtpuuun3at5y4hs16eo8bk6zgq9pa1du3uamucbhtx184iwhzb1fg1a8rhewc4w4zhhpn78mdscf91bpb8p9y4ji3cz1dy",
+      "bytes": 16051
+    },
+    {
+      "name": "libXi-1.8.4_1,1.pkg",
+      "remote": "All/Hashed/libXi-1.8.4_1,1~2$hpzcrtxo.pkg",
+      "checksum": "2$hpzcrtxozap6s3kkx4rx33ox1n73au99dg748y16u3ixdp5ghj1sxqih3bfuwwb8nomzbug33rsjdi7iauwz7jg7yy9np8fdtbukobn",
+      "bytes": 134078
+    },
+    {
+      "name": "libepoll-shim-0.0.20240608.pkg",
+      "remote": "All/Hashed/libepoll-shim-0.0.20240608~2$fjk9e7ft.pkg",
+      "checksum": "2$fjk9e7ftu467cf5dedbpcqaj9oziku3p1stmrbg7zd63rcm6ibrc8edxf349gab1e8bhkth56utey5kxat99pr9taehf7wd79x7kgoy",
+      "bytes": 22401
+    },
+    {
+      "name": "libevdev-1.13.2.pkg",
+      "remote": "All/Hashed/libevdev-1.13.2~2$6wa4hu6g.pkg",
+      "checksum": "2$6wa4hu6gqpsmpua94go87rgu8wk4wq7tr3xddw9o34buo8yx61zkmt6boe4msbfmfsy93hz7yt8anin9ou9w3xpzcgztt3apei15d1n",
+      "bytes": 61272
+    },
+    {
+      "name": "libmtdev-1.1.7.pkg",
+      "remote": "All/Hashed/libmtdev-1.1.7~2$juwfo5yb.pkg",
+      "checksum": "2$juwfo5ybpc8jcgnsy14ipidnqogis4aay6sk5gmbaeybrhz1mikkkkr9kyhjh6uof48kmjf11n8hrdc5wodks958y1kgotprqcprzhy",
+      "bytes": 21807
+    },
+    {
+      "name": "libudev-devd-0.7.0.pkg",
+      "remote": "All/Hashed/libudev-devd-0.7.0~2$y7ea9ug4.pkg",
+      "checksum": "2$y7ea9ug4j93nddbqqdobsq383inb3z793jb974m6b3yjtgt11yx5hjkpam6qh8ru6ejnfp8x7f47144brj9qhsba736nbg34xxj9znb",
+      "bytes": 23278
+    },
+    {
+      "name": "indexinfo-0.3.1_1.pkg",
+      "remote": "All/Hashed/indexinfo-0.3.1_1~2$1ujyzas4.pkg",
+      "checksum": "2$1ujyzas46ppxyo6cnaf41jafjzsgx3y5isnymux8hessxbso6m3ihhdqi6gq3drzeturdf79xd99kbjjiz6br6mhgg8h36qbnbwgnqn",
+      "bytes": 6298
+    },
+    {
+      "name": "gettext-runtime-1.0_2.pkg",
+      "remote": "All/Hashed/gettext-runtime-1.0_2~2$7utc3aby.pkg",
+      "checksum": "2$7utc3abyfh3day3e9or4waefaexem1516q9kjk3jq3h8tg5uajdhs1ajw7ibys94m65q6rk4w4951oozwiwphrks88fe39d6traeiyd",
+      "bytes": 308121
+    },
+    {
+      "name": "libffi-3.8.0_1.pkg",
+      "remote": "All/Hashed/libffi-3.8.0_1~2$gzs6wppy.pkg",
+      "checksum": "2$gzs6wppy6ugidjxwi85qtfbzndm3gefdm9r6s8hwu3rfm5weg6rxbdo3da8wfduzgfebnfroi6crx3p4mgs4q5e1yct7tyg7k4codny",
+      "bytes": 57663
+    },
+    {
+      "name": "libiconv-1.18_1.pkg",
+      "remote": "All/Hashed/libiconv-1.18_1~2$ehqg41j6.pkg",
+      "checksum": "2$ehqg41j64a47rfpyhgsue6n9i3juix59nwfo73kidm3kz3acbssqkpbqnnnm8gquo4z89yi513615i47wpewkmmpgf3b4xgwfs69d6y",
+      "bytes": 747855
+    },
+    {
+      "name": "libinotify-20240724_3.pkg",
+      "remote": "All/Hashed/libinotify-20240724_3~2$9ztqqtqy.pkg",
+      "checksum": "2$9ztqqtqy8rn9smgajgzjmwn7z8y63ycwuwjtxh7xhkxg7qcy4wrqhoni7rkkoqxtqgxbhwhmyusamf7uzi1k9kentxis5hyuh3cd6fy",
+      "bytes": 30390
+    },
+    {
+      "name": "pcre2-10.49_1.pkg",
+      "remote": "All/Hashed/pcre2-10.49_1~2$6ciodc7p.pkg",
+      "checksum": "2$6ciodc7pgwgqk7rsr1ndhaxj5s6qr7doo7jgk1e67xs3e6w168ew1893oijsqg819cr51wxn6ycr4spesnghy5hkbfij9rmr3g7eqqn",
+      "bytes": 1526296
+    },
+    {
+      "name": "expat-2.10.0_1.pkg",
+      "remote": "All/Hashed/expat-2.10.0_1~2$ahmnkk6o.pkg",
+      "checksum": "2$ahmnkk6ozkrxysjxhbnnb59er64ugezjo8on49tq6sxoc8oy6jdcjwygcugiee6cmqz1hzcab6e5c311tuorqgpe69a1mxg8pagr6uy",
+      "bytes": 142301
+    },
+    {
+      "name": "mpdecimal-4.0.1.pkg",
+      "remote": "All/Hashed/mpdecimal-4.0.1~2$dc4utcht.pkg",
+      "checksum": "2$dc4utchtfmmzbfx6qq3eoh47zfoid41amc8ukt9p46o7q1i9uaj9aix4gycnohz3mcq8tz3xsha35a19qc68ez7juc7bb9t8gf67otn",
+      "bytes": 161264
+    },
+    {
+      "name": "readline-8.3.6_1.pkg",
+      "remote": "All/Hashed/readline-8.3.6_1~2$6yrd4zig.pkg",
+      "checksum": "2$6yrd4zig9a7brkgwjc45eajhqyzi5xjmchyomu3arfrdpq3yut7gdno71ii6u19nswhtamawot6j6168mj64o7ot1wzw7ct6dhjh93d",
+      "bytes": 481448
+    },
+    {
+      "name": "python312-3.12.16_1.pkg",
+      "remote": "All/Hashed/python312-3.12.16_1~2$byihbtqb.pkg",
+      "checksum": "2$byihbtqbi7q6tei8g9bboepe8exk8s6fjynxr3amc9di7fpzoc3jz96f4qhedz1d4akruhawzojaxnzcye9xbxgkriydeedxkqnyh3b",
+      "bytes": 38504714
+    },
+    {
+      "name": "py312-packaging-26.3.pkg",
+      "remote": "All/Hashed/py312-packaging-26.3~2$fao5tjwa.pkg",
+      "checksum": "2$fao5tjwatanotqd5mbdeqo96g96mtd6jra6a8aawhbk3nbn4cqacu91dsuhh4xupebco18wudr6bxj3h98pfz1txpdjwmdyzrxpp6yd",
+      "bytes": 245337
+    },
+    {
+      "name": "glib-2.88.3_1,2.pkg",
+      "remote": "All/Hashed/glib-2.88.3_1,2~2$4m869mco.pkg",
+      "checksum": "2$4m869mcojqnph8w1hcqjj9tp51cn5jag5hui3sx1ctxyybd4sekrs3xgu5sik6upjf4htied3etqdgw3dzsorqybotrs1jrktcpc9bb",
+      "bytes": 11290047
+    },
+    {
+      "name": "libgudev-237.pkg",
+      "remote": "All/Hashed/libgudev-237~2$omqfoh6z.pkg",
+      "checksum": "2$omqfoh6zxakcf4j3z97t7mjggbmztgbtktssf9w4kpgjc4ejr4w9tip1dh4a5pmqk5mzsxax99rtmpztyhwh3ghqhac66jbwzhhcxgy",
+      "bytes": 52064
+    },
+    {
+      "name": "py312-libevdev-0.11_2.pkg",
+      "remote": "All/Hashed/py312-libevdev-0.11_2~2$766ejnpi.pkg",
+      "checksum": "2$766ejnpi8hpkrwba9g36fn1k17eyco6r4kh9kgdr55wswatiohbrwd8h8sk7owwupja4upuqhm6y6jfar9wug97aapy41kuowt5tuky",
+      "bytes": 39615
+    },
+    {
+      "name": "libwacom-2.19.1.pkg",
+      "remote": "All/Hashed/libwacom-2.19.1~2$atqgiggu.pkg",
+      "checksum": "2$atqgiggu1siwf3rgcx64cfrjgmjc18x3spgqzzs6uawan33p8sd8xgp1ejjx3umxc81az1mprt36n5ezdcuh73js571ffhkhfuum3cn",
+      "bytes": 201154
+    },
+    {
+      "name": "libedit-3.1.20260512_1,1.pkg",
+      "remote": "All/Hashed/libedit-3.1.20260512_1,1~2$1r4iyqid.pkg",
+      "checksum": "2$1r4iyqidxwk4m4faeyfgkzugdctt1s6xrfn1a4a5wwpqnj19ehrdj18squfz3f37j5qbqb5bsrtw6t5e9s4dapcrduggaazh1d94ydn",
+      "bytes": 157557
+    },
+    {
+      "name": "lua54-5.4.8_1.pkg",
+      "remote": "All/Hashed/lua54-5.4.8_1~2$xuzsp3ph.pkg",
+      "checksum": "2$xuzsp3phepp9ubnke15chnxe6wabeauo11cxaon4f7dgncipiyhhz5fi9j68uogmx9bk5e89hpt8ygdf7ftfxbubpm8u1kiq4feaicb",
+      "bytes": 355796
+    },
+    {
+      "name": "py312-evdev-1.9.1_1.pkg",
+      "remote": "All/Hashed/py312-evdev-1.9.1_1~2$i3uhrkde.pkg",
+      "checksum": "2$i3uhrkde174ff83jhijtzoyaairmi34neunycwesj4rm73sctdi5f1epdmfote5zdcpwiqdqbg8igcmw9mky4n9cywko8pqu4iew6uy",
+      "bytes": 71820
+    },
+    {
+      "name": "py312-six-1.17.0.pkg",
+      "remote": "All/Hashed/py312-six-1.17.0~2$udu8jhcc.pkg",
+      "checksum": "2$udu8jhcc1afy5q5omsn5ubxc935ucj7og3xyfd4ycqgudfrcqeqt531n153dnf7g7uawups3f7h6386siuj7yzny7tnfc87xi36h45d",
+      "bytes": 26910
+    },
+    {
+      "name": "py312-pyudev-0.24.1_1.pkg",
+      "remote": "All/Hashed/py312-pyudev-0.24.1_1~2$761h96gs.pkg",
+      "checksum": "2$761h96gsn5418ae7xuemg5crjpxxrspafxx6onosafib7gtre8nanxy6dyp47com7djggjpxmz3s5nzzmgqbgwj76jgu6chfu8sojnb",
+      "bytes": 77940
+    },
+    {
+      "name": "libinput-1.31.1_1.pkg",
+      "remote": "All/Hashed/libinput-1.31.1_1~2$p3rgb6az.pkg",
+      "checksum": "2$p3rgb6azy7tu1qchuwwq8iuyt3n458owbkqhjnn4d4i43wy639nzqfguit1urcmfmrj1jssjqsqgj65hothz5ck8t9bi94sdo91anty",
+      "bytes": 351501
+    },
+    {
+      "name": "brotli-1.2.1_1,1.pkg",
+      "remote": "All/Hashed/brotli-1.2.1_1,1~2$pxws155a.pkg",
+      "checksum": "2$pxws155ab71hk85ck9ixfi9skb9b8r186ou18zruw5j4q5hg4mxsqsdq911ezmczkodnq6pexs5dufyida6mpe93cqyumtemunqpr9y",
+      "bytes": 398695
+    },
+    {
+      "name": "png-1.6.58_1.pkg",
+      "remote": "All/Hashed/png-1.6.58_1~2$8ossuss7.pkg",
+      "checksum": "2$8ossuss7r3qtefb8gxrs546taf6sdhj18jb9zxb68ix9aczd3ir4ppwrh77exyco71caz6yayn38765ystoqf6c1tncq5u4y78w98ny",
+      "bytes": 315047
+    },
+    {
+      "name": "freetype2-2.14.3_1.pkg",
+      "remote": "All/Hashed/freetype2-2.14.3_1~2$h9d6gors.pkg",
+      "checksum": "2$h9d6gorsinops6nkd8ig7gfec5qm6djcrifmahh9zmru46cghx9gdfzj98offp4di9e7acjeikgz6ukgwfwi146azz6myis1ctzum8y",
+      "bytes": 1249236
+    },
+    {
+      "name": "libfontenc-1.1.9.pkg",
+      "remote": "All/Hashed/libfontenc-1.1.9~2$9m3fwo4n.pkg",
+      "checksum": "2$9m3fwo4nq9o9pz5zfsru48yx888df9nawy94eaegci6d9wfuwr1frxss7ezbagqnfn6mhe8gup88cwyn8apdexujkpfgu6payr5qzpn",
+      "bytes": 22191
+    },
+    {
+      "name": "libXfont2-2.0.9.pkg",
+      "remote": "All/Hashed/libXfont2-2.0.9~2$96uauqoc.pkg",
+      "checksum": "2$96uauqocwcd6ffdfdqzjdxkdy9mpcxewhhrmdm7yau15oqiyu7gp8inbeszxy6gsw3eqnr7t49a9j9k8mf1hqmqry6bc6qe3hre8gfb",
+      "bytes": 146894
+    },
+    {
+      "name": "hwdata-0.411,1.pkg",
+      "remote": "All/Hashed/hwdata-0.411,1~2$ea4ewosi.pkg",
+      "checksum": "2$ea4ewosixaqui5ya1m7r3s8e5dff7ocmkximedb1pbz4tchigqajoxjxyiy4ofmsztqk3n84mymc68qcppeqrucipkng94wuot96tod",
+      "bytes": 1789651
+    },
+    {
+      "name": "libpciaccess-0.19.pkg",
+      "remote": "All/Hashed/libpciaccess-0.19~2$xu3k3ea1.pkg",
+      "checksum": "2$xu3k3ea1xaozhbse1izkkb5s7tmq6y716m83drwcz9y88p6jt63gxgecorgn5py66e1m4wnuuhpu6ikozp6xmcm1jxjtddz5jkyhi5y",
+      "bytes": 18326
+    },
+    {
+      "name": "libdrm-2.4.134,1.pkg",
+      "remote": "All/Hashed/libdrm-2.4.134,1~2$dtnsqcza.pkg",
+      "checksum": "2$dtnsqczay5ag8ri5qx8qb7akwye4u54g3ombqfbe1auwcg8tfejez63pzi5s74sqxsq4jhyneuiqikscjxa8qhgdzb7zp1xzjm9e5cb",
+      "bytes": 294681
+    },
+    {
+      "name": "libglvnd-1.7.0.pkg",
+      "remote": "All/Hashed/libglvnd-1.7.0~2$if35b7eo.pkg",
+      "checksum": "2$if35b7eo6iw7qnxnuyjbd3gtbeq5wsuubz9yzh8mjjo9g1ci9gbh7qprwy86oendctxifh3oo4grxntq4ofbzcfondd9zczrrr4wo3b",
+      "bytes": 398827
+    },
+    {
+      "name": "libepoxy-1.5.10.pkg",
+      "remote": "All/Hashed/libepoxy-1.5.10~2$szhmgyiu.pkg",
+      "checksum": "2$szhmgyiuro7cm5zdwhdfagimzabio9oayqfzt3wmat5cakyxxbothp8pbnkee6qefgrcc7zc3neduqmwxn13w1yhdw5xqg81hh3dk9n",
+      "bytes": 319547
+    },
+    {
+      "name": "libunwind-20250904_1.pkg",
+      "remote": "All/Hashed/libunwind-20250904_1~2$5t6ddcjm.pkg",
+      "checksum": "2$5t6ddcjmo7jk5fsn987p7ey3qhpfecj5t4ao8wgkro4x1gtk7oz7iue6fn9y3hanpshxzn9wr94x97x34bqisbskw6dfeziwcko7ixd",
+      "bytes": 218224
+    },
+    {
+      "name": "libxcvt-0.1.3.pkg",
+      "remote": "All/Hashed/libxcvt-0.1.3~2$yumsj1rk.pkg",
+      "checksum": "2$yumsj1rk56or7ju9ws6jwmfwa7breok5gpfm1kaqrp4fboh8cedqsozekomqt1ki3cq4dkf1ws45bofr76iyc73469f7wkm45dhytrd",
+      "bytes": 10094
+    },
+    {
+      "name": "libxkbfile-1.2.0.pkg",
+      "remote": "All/Hashed/libxkbfile-1.2.0~2$961b4iec.pkg",
+      "checksum": "2$961b4iecj8ubpgsnzxttwz3ck5bexstd7zcbb6i67o9guj74dkdfi1pqqesxfbs66jx3h8w6mrry1om8hz4tde1ofinu91fphs3ixty",
+      "bytes": 77943
+    },
+    {
+      "name": "libxshmfence-1.3.3.pkg",
+      "remote": "All/Hashed/libxshmfence-1.3.3~2$s36jzbde.pkg",
+      "checksum": "2$s36jzbderwnmzqqbzq8pnjoz8idz44t9kwon61mcexh7rm77zpbwfx7eizrbuocbuuj5a6qjot6jy9f36wuujccysb3arzffkb6ji5n",
+      "bytes": 6220
+    },
+    {
+      "name": "libXdamage-1.1.7.pkg",
+      "remote": "All/Hashed/libXdamage-1.1.7~2$3fwgk3oz.pkg",
+      "checksum": "2$3fwgk3ozwcjskgjn157e7i3tox6mp9dwyparfn664rcufp831ganpgqxeecqg9kt455fc1rukzhh4m5ypi6syxftspk41ht7esuu4kb",
+      "bytes": 7789
+    },
+    {
+      "name": "libXrender-0.9.13_1.pkg",
+      "remote": "All/Hashed/libXrender-0.9.13_1~2$j6sy5fu8.pkg",
+      "checksum": "2$j6sy5fu83ifpj9gxfer6mrejjnxqj81nptpxpik3pwyfo7zr1a8dnicm6unq9w5k5yqkhhgn9k8iczpa79nuhiythtxyh977ikfxfsd",
+      "bytes": 34658
+    },
+    {
+      "name": "libXrandr-1.5.5_1.pkg",
+      "remote": "All/Hashed/libXrandr-1.5.5_1~2$984doi8u.pkg",
+      "checksum": "2$984doi8uo5zbwxa7i76frdhu8hrmjeoyjkyzdkcj3ogb1345hrci6w6z1yk8n4xjpn8d4eo6t4xdafjfeo91gq8c1r1sji6natjzkjd",
+      "bytes": 33088
+    },
+    {
+      "name": "libXv-1.0.13_1,1.pkg",
+      "remote": "All/Hashed/libXv-1.0.13_1,1~2$oq81g5f5.pkg",
+      "checksum": "2$oq81g5f5b516ar5somiyddu4he11mymidgri1ygn9pj1a7n1bszrrydqaqm7r7qra9qshhhz65zff4gsdnzp9skbbzmn1e9y74szbqn",
+      "bytes": 38398
+    },
+    {
+      "name": "libXxf86vm-1.1.7_1.pkg",
+      "remote": "All/Hashed/libXxf86vm-1.1.7_1~2$n3cp3twa.pkg",
+      "checksum": "2$n3cp3twa43aehwucbf7fcbtux8nu4j9u8fyfbo74f9fd44gu9sgr1o63bt59r4cwo8mspdg9gszczu9gwwwgpzr8b41k66ssn587d7y",
+      "bytes": 17953
+    },
+    {
+      "name": "libdisplay-info-0.4.0.pkg",
+      "remote": "All/Hashed/libdisplay-info-0.4.0~2$pocxqzms.pkg",
+      "checksum": "2$pocxqzmsrcjsoqmq38oi8dchnhytuckec6poimiatb1866r9ucqdrqndjzsz5gcxu7g5ytwnkcz4mkfkcjacmqh96a8cntipjxgyaqy",
+      "bytes": 124388
+    },
+    {
+      "name": "lua53-5.3.6_2.pkg",
+      "remote": "All/Hashed/lua53-5.3.6_2~2$6r7sfkzt.pkg",
+      "checksum": "2$6r7sfkzts878546j8tctkmee5rooaiu8t4e49st6361ygjw7rr8kbb38gcg9h6sdu3qff6zn47c68opwm9qftegyffau16n75yq51wb",
+      "bytes": 308580
+    },
+    {
+      "name": "perl5-5.42.3_1.pkg",
+      "remote": "All/Hashed/perl5-5.42.3_1~2$g54tk9a4.pkg",
+      "checksum": "2$g54tk9a4dmdz1m7d6imoc4ozeaf5qqjykrrq1u95az1zdsdr7f345icr5ka77jeun5nxcknp3qbofzpwnjmnudjuo9dgb3ms8rsii3y",
+      "bytes": 16812986
+    },
+    {
+      "name": "liblz4-1.10.0_3,1.pkg",
+      "remote": "All/Hashed/liblz4-1.10.0_3,1~2$daa79k3k.pkg",
+      "checksum": "2$daa79k3ks9goy4h6y9pc1ttssipuubhibrz156gef8ess4ho8r4jzkr7s9a6osmzdozgeefuhysaaye85qpmt4twefnoaeg67tfmuun",
+      "bytes": 183286
+    },
+    {
+      "name": "zstd-1.5.7_3.pkg",
+      "remote": "All/Hashed/zstd-1.5.7_3~2$bgfckt86.pkg",
+      "checksum": "2$bgfckt86whbsie4adet7rkut7rc9tn8odfbzthrdsiph6t55cro16kkmtjaj79rqm4k33o7r14unrqb8mrnwsmtka7dos5qdybjxkjd",
+      "bytes": 523857
+    },
+    {
+      "name": "llvm19-19.1.7_5.pkg",
+      "remote": "All/Hashed/llvm19-19.1.7_5~2$fdawhefu.pkg",
+      "checksum": "2$fdawhefu1xxqzi788rmknymmg448b6kwt8kedkcp8u3syw4w5h4k31gdo1inkghf6h6ijitrxuetgjkqo88nhy497kmchekbpoffbub",
+      "bytes": 284792753
+    },
+    {
+      "name": "spirv-llvm-translator-llvm19-19.1.22.pkg",
+      "remote": "All/Hashed/spirv-llvm-translator-llvm19-19.1.22~2$568rbidq.pkg",
+      "checksum": "2$568rbidq6b6ijzsb1ic7rfm4wcac8r7n4fhn5mzk4hbq8zg664g9fxqwxx9tq8dirnkmoi6zedg4rzgwdjdjdm44xir6yf3qgt9u16d",
+      "bytes": 992709
+    },
+    {
+      "name": "spirv-tools-2026.3.pkg",
+      "remote": "All/Hashed/spirv-tools-2026.3~2$g1j4ira4.pkg",
+      "checksum": "2$g1j4ira4xdy9wcr79yqp17h9ik5199pp68jxuw88zayh8f96p8k4iinukonb6b6t9uk97ftz4yprj4mmrjkmp391hqp8zdscx3bjdud",
+      "bytes": 4909386
+    },
+    {
+      "name": "libxml2-2.15.4_1.pkg",
+      "remote": "All/Hashed/libxml2-2.15.4_1~2$cu1eufe1.pkg",
+      "checksum": "2$cu1eufe1upcu9ofenuwd8a43znr16cafq5yz8froi7rzrskwofu9oym57794awztexkrp6qn8jg9pe87jxc3cxbrdzkohuxh6cf7e4n",
+      "bytes": 926826
+    },
+    {
+      "name": "wayland-1.26.0_1.pkg",
+      "remote": "All/Hashed/wayland-1.26.0_1~2$bga9c6yz.pkg",
+      "checksum": "2$bga9c6yzfdudzb7tphz9pab13j1crnpeof8sbedee9wfdjwdeirom8cdhpxy4xets8pbkobz8imf1y8egg6n558g5pdnbgdej1dawpb",
+      "bytes": 151872
+    },
+    {
+      "name": "mesa-libs-26.2.2.pkg",
+      "remote": "All/Hashed/mesa-libs-26.2.2~2$q7c7pomz.pkg",
+      "checksum": "2$q7c7pomzwwugmzu6zurh63cewe3pyxn947qdzgsyj4ntjs3dm8fyr3dn4wrqrqsfcpe6omaq6b5cwgmbgnnzwa4aype66rbhc1yeksy",
+      "bytes": 10245651
+    },
+    {
+      "name": "mesa-dri-26.2.2.pkg",
+      "remote": "All/Hashed/mesa-dri-26.2.2~2$9i79z9ai.pkg",
+      "checksum": "2$9i79z9aig37x517ynee691m5qmiqk31bin9e7ipjo3u4wccaitpgn43wcfibahgccurkq71bn5czcdq4sytwmj44dpfc1y1gzibrucb",
+      "bytes": 9676590
+    },
+    {
+      "name": "pixman-0.46.4_1.pkg",
+      "remote": "All/Hashed/pixman-0.46.4_1~2$aiaiyb7m.pkg",
+      "checksum": "2$aiaiyb7mijzxsy7n1hzxon3bob7is1rzyti357ceao3qzaoyxpqtkhz69u15e3twkekem9pa38b454oku1okrk66xxyce17mu1xaghn",
+      "bytes": 277054
+    },
+    {
+      "name": "xkbcomp-1.5.0.pkg",
+      "remote": "All/Hashed/xkbcomp-1.5.0~2$1hhia9y7.pkg",
+      "checksum": "2$1hhia9y7gnwxdbd9ruiamk75x1q11cwms73yoesbwqk7rpk5roa56pdc1owpauzj7oc7mpijza6r6h8f6du8jfy3stomk9cdfsi5m1y",
+      "bytes": 87093
+    },
+    {
+      "name": "xkeyboard-config-2.48.pkg",
+      "remote": "All/Hashed/xkeyboard-config-2.48~2$hwthopcz.pkg",
+      "checksum": "2$hwthopczjh738xo1g1iuwn7dee5t6ndsrh1m1k97qkt34k1u37xe6au3jq7d5wwhbn375imnjda4jx99zpezm3cfu937cgn5f1ct6hy",
+      "bytes": 923040
+    },
+    {
+      "name": "xorg-server-21.1.26_1,1.pkg",
+      "remote": "All/Hashed/xorg-server-21.1.26_1,1~2$uqz8u88t.pkg",
+      "checksum": "2$uqz8u88taasakjw6hxauaxrdkidriqx8qse7nncu8xg8kg7u6iy3qte1568x8ctybsspu47d533h4rgx5oeec3wqrznfafrbofkxcqb",
+      "bytes": 1632410
+    },
+    {
+      "name": "xf86-input-libinput-1.5.0.pkg",
+      "remote": "All/Hashed/xf86-input-libinput-1.5.0~2$7npzo8tj.pkg",
+      "checksum": "2$7npzo8tjkbpmrbnk3677wq88ehh8jfc98jnkcfrposckuccxs668nps349whcyffms75nr58dqyrxdmbhe6gf5a16xkd4tun4gb58iy",
+      "bytes": 44575
+    },
+    {
+      "name": "xf86-video-vesa-2.6.0.pkg",
+      "remote": "All/Hashed/xf86-video-vesa-2.6.0~2$oy99aen4.pkg",
+      "checksum": "2$oy99aen4ghndot4zzorz1yr4od8xndub5xxhmb13de6arfnm6pxoxurjqu1q1afy6ozmtt6yyub1yjs7zhcxennfodi6rpai8pds9ob",
+      "bytes": 13713
+    },
+    {
+      "name": "xinit-1.4.4,1.pkg",
+      "remote": "All/Hashed/xinit-1.4.4,1~2$nxq5act6.pkg",
+      "checksum": "2$nxq5act61xg9a6eqhegn4nrcj8g8sztu7cyjfehj1yd5bzoipyrzqb1xg5jtqjk5y8egcqgudkawyf5yzn7ba5w6sttjh49am3jmbcn",
+      "bytes": 18033
+    },
+    {
+      "name": "xorg-minimal-7.5.2_3.pkg",
+      "remote": "All/Hashed/xorg-minimal-7.5.2_3~2$xxhbs4g5.pkg",
+      "checksum": "2$xxhbs4g5rsxwqmh3pg53fkgwd9pr9b9g4oirq59hopkxyimz4e45eueoepsfi7ikucabudfscfxaaxcfstdtrwpt1191puwwhiypkyy",
+      "bytes": 1214
+    },
+    {
+      "name": "xf86-video-scfb-0.0.7_2.pkg",
+      "remote": "All/Hashed/xf86-video-scfb-0.0.7_2~2$czjejaei.pkg",
+      "checksum": "2$czjejaeio4eysh5cec6dpwa8uefn811muukdn3gsyad57wzi61yru75rnikmb7zcadthb5oek1qxxc8tpkwx1dxy1dsp4d488tgijsb",
+      "bytes": 10990
+    },
+    {
+      "name": "fontconfig-2.17.1_1,1.pkg",
+      "remote": "All/Hashed/fontconfig-2.17.1_1,1~2$debi66wy.pkg",
+      "checksum": "2$debi66wy67xh566974k8t5sm8hmejgq9n8n8yooer9wan15ckpxgi9opoe53n3tp1cefx8pck9iwsj1x611osjeeag3d8hmrwjznztn",
+      "bytes": 527612
+    },
+    {
+      "name": "lzo2-2.10_3.pkg",
+      "remote": "All/Hashed/lzo2-2.10_3~2$9637imy4.pkg",
+      "checksum": "2$9637imy4e7wb4kmp6zg6tgdsam8cb1r159xj4udscn5ufx8gcy9yp7u935pzias7t574re9i97mu3fenkizen33ts3ksx6c3oanf3db",
+      "bytes": 125088
+    },
+    {
+      "name": "cairo-1.18.2_1,3.pkg",
+      "remote": "All/Hashed/cairo-1.18.2_1,3~2$b5kdeuay.pkg",
+      "checksum": "2$b5kdeuay3nuo9wfpwp8qxpken81cisowaazxjafh71icn7odjtbnnpfg9u84mq51zgym1pta9fcwyubgraaz58w4xh6e6be6pub3z5b",
+      "bytes": 810332
+    },
+    {
+      "name": "jpeg-turbo-3.2.1.pkg",
+      "remote": "All/Hashed/jpeg-turbo-3.2.1~2$7hnz99ot.pkg",
+      "checksum": "2$7hnz99ot6ebirkygnnknwza7oakrtdu6i95gcybcfd1hxx18hmj669hsdfqhtcn9frfgcjro5k6rz5bkp697kciw9oaqahdgu7in7pn",
+      "bytes": 520598
+    },
+    {
+      "name": "shared-mime-info-2.4_2.pkg",
+      "remote": "All/Hashed/shared-mime-info-2.4_2~2$puhmw1xx.pkg",
+      "checksum": "2$puhmw1xxgk8u5m3kq6hppn8b3shah6icdbsrx4natgmb676gisnbeb9gqjcgrqyrq648wbk3zfnoteeeaixbrmw3srnn63fi8a19cdn",
+      "bytes": 650747
+    },
+    {
+      "name": "jbigkit-2.1_3.pkg",
+      "remote": "All/Hashed/jbigkit-2.1_3~2$6cpx6ppc.pkg",
+      "checksum": "2$6cpx6ppcqixz1ybukt3tqfoo6bifrgr8pkqag8u3ne3n5hf7mbopcu1h4po9y5eo9kmi5cqfee5iftwg8rnp376zegkohckqob6ur9n",
+      "bytes": 81596
+    },
+    {
+      "name": "lerc-4.2.0.pkg",
+      "remote": "All/Hashed/lerc-4.2.0~2$46u5qnu5.pkg",
+      "checksum": "2$46u5qnu5wtj9mk6hqxra8jaw38xtn8pwwiqt7wm1cibuzuyygidrarr5yrdu38e5nufpz8x164f44azbyzgkhj1395fksngb5rgpicb",
+      "bytes": 170327
+    },
+    {
+      "name": "libdeflate-1.26.pkg",
+      "remote": "All/Hashed/libdeflate-1.26~2$i9aoz9y8.pkg",
+      "checksum": "2$i9aoz9y88oemjssixekb3qoh446bur8wi7dbx7afonpkjsduzxc49od4edcgg5y4ge7dqb3b65s8u8ug7w7h7ffqm9bdqjajn786dpb",
+      "bytes": 89239
+    },
+    {
+      "name": "tiff-4.7.2_1.pkg",
+      "remote": "All/Hashed/tiff-4.7.2_1~2$d1erd4w6.pkg",
+      "checksum": "2$d1erd4w6qbpkso4e4kt4koh5iqgk8em6xy3cu1puu7dd5644pe1qswoftkgoabngdyh4yhu41oedkpqk41f35o17yo7qgc93511e8hb",
+      "bytes": 1263856
+    },
+    {
+      "name": "gdk-pixbuf2-2.44.1_1.pkg",
+      "remote": "All/Hashed/gdk-pixbuf2-2.44.1_1~2$a5mhqmcg.pkg",
+      "checksum": "2$a5mhqmcgfdguiehtdc1g4aszmghc9zgbii6wtxrtuzxwjtyijus19p1d64hz9jtyfunk7nxummzacyzc5oi3x66b1kgra11e5ngoejb",
+      "bytes": 1803090
+    },
+    {
+      "name": "graphite2-1.3.15_1.pkg",
+      "remote": "All/Hashed/graphite2-1.3.15_1~2$eoeu4dt5.pkg",
+      "checksum": "2$eoeu4dt5zcjt1mn5pbubyaey9upgbe7wia5c1rn9i54tpxsqgjmuzynr8nqtg9g1wwi5zbcpy93n18b8j5fe4pq8tuoaj8eqtedgy7b",
+      "bytes": 109092
+    },
+    {
+      "name": "harfbuzz-14.2.1_1.pkg",
+      "remote": "All/Hashed/harfbuzz-14.2.1_1~2$6u75k1si.pkg",
+      "checksum": "2$6u75k1siw4tt44s1hrsqansbdxj1pg4x4hfoctekqqzfg4hie5rp4ace155ad3ukea8xccws4d8apjymc5fssmkw6nj73xez1hp7ezy",
+      "bytes": 1458602
+    },
+    {
+      "name": "giflib-6.1.3_1.pkg",
+      "remote": "All/Hashed/giflib-6.1.3_1~2$6gkspcx1.pkg",
+      "checksum": "2$6gkspcx1tkehurq97rg89xyym3mddona4k1oer9shncwxc8859wh66wk15a6c5g6s8gkt1wy6kzs6epqejrn89zienj1zedokjpewhy",
+      "bytes": 245501
+    },
+    {
+      "name": "vmaf-3.2.1.pkg",
+      "remote": "All/Hashed/vmaf-3.2.1~2$yhqs413o.pkg",
+      "checksum": "2$yhqs413oikp7oofce3p9x4cmrybkn9k8zfjjp1cdigdf4cboxbifa7sdsnrm7judk4to3w8oerbtc9ij4qks6g4f6zonrobf5hk7f5y",
+      "bytes": 526059
+    },
+    {
+      "name": "aom-3.15.3_1.pkg",
+      "remote": "All/Hashed/aom-3.15.3_1~2$o5gce4aq.pkg",
+      "checksum": "2$o5gce4aqboeh9yp4fiae55f7uaqa1knyy816wiwchdyy6aigu55du4dgcrcizop5udi5ocm976d1fndp4r8i1abtdkhi5griboe89yb",
+      "bytes": 3618390
+    },
+    {
+      "name": "dav1d-1.5.5_1.pkg",
+      "remote": "All/Hashed/dav1d-1.5.5_1~2$5mppks1m.pkg",
+      "checksum": "2$5mppks1mqr5ci4h85isppbbma47wh8mrwfzbscwwuepwa1z5t6oa1fkg9gdcse59oqh96mknxndo3bf1i3j11p5a3379qoa3ptq3bmd",
+      "bytes": 682348
+    },
+    {
+      "name": "gmp-6.3.0_1.pkg",
+      "remote": "All/Hashed/gmp-6.3.0_1~2$jzm18xcq.pkg",
+      "checksum": "2$jzm18xcqgu7acnzswutrzh71h1hnmcu795fhgaibhnran4h9jgse9cxodpqu5n15r3o4qy8m4jqc3j1xjuu1nc3n96zjy6j4s344s1d",
+      "bytes": 513017
+    },
+    {
+      "name": "libunistring-1.4.2_1.pkg",
+      "remote": "All/Hashed/libunistring-1.4.2_1~2$fn5zd16f.pkg",
+      "checksum": "2$fn5zd16fix8huo8g7jw783aqmu6h4xag5wt8whtmm95mjqgagb75cmp74e5fuubt3t6swoxqrxa6dhru3icf5s5yd95rjt5hxggwgwb",
+      "bytes": 761779
+    },
+    {
+      "name": "libidn2-2.3.8.pkg",
+      "remote": "All/Hashed/libidn2-2.3.8~2$j8fucfgn.pkg",
+      "checksum": "2$j8fucfgnd4f37n6xjjnetjogcrdzg3oc4hi7i58ecg3gtmdyum57mxymwmtnqki7zp111x7hh115xy47zi7wjt8xb7zd7fpjum9mfcd",
+      "bytes": 165841
+    },
+    {
+      "name": "libtasn1-4.21.0_1.pkg",
+      "remote": "All/Hashed/libtasn1-4.21.0_1~2$ews5kwgq.pkg",
+      "checksum": "2$ews5kwgqgux11fk95ctjt5a6n3478jzbsiahb66m5yddkqjqzp5dwswftguxcax48fk69a81w4z1th3zcub83msy8gf5oza5m77ppxy",
+      "bytes": 184156
+    },
+    {
+      "name": "nettle-3.10.2_1.pkg",
+      "remote": "All/Hashed/nettle-3.10.2_1~2$hyyeoaph.pkg",
+      "checksum": "2$hyyeoaphxhjie53sg1shsw44r1bjo4ubga6h7yaw3bpqk85c7fcamh1ijwn9ats5c5xgsuuapcyh8w3x4ao3z9z3dgcuzjwayxpiz1b",
+      "bytes": 1647775
+    },
+    {
+      "name": "p11-kit-0.26.5_2.pkg",
+      "remote": "All/Hashed/p11-kit-0.26.5_2~2$edw9ynhh.pkg",
+      "checksum": "2$edw9ynhhg8b3riwsgdaznd5cpo3bs6duxpp1q63ifjnsi99fwmer3zcqnifiei8c7dtr186qh7d5usbxa5bd47e4i5duhfk3nzex39d",
+      "bytes": 719090
+    },
+    {
+      "name": "gnutls-3.8.13_1.pkg",
+      "remote": "All/Hashed/gnutls-3.8.13_1~2$n689omio.pkg",
+      "checksum": "2$n689omio6h4n5kgwp7sshojd5h71rmw1jcym3gxfdgbp3k17sheue58chcatpaydideq6kx1j1zca937kustmiw9n4g6qdkquse5mjn",
+      "bytes": 2883648
+    },
+    {
+      "name": "mpg123-1.33.7_1.pkg",
+      "remote": "All/Hashed/mpg123-1.33.7_1~2$19okxqjn.pkg",
+      "checksum": "2$19okxqjnc7gpd99enbph1fbbb4bkdit7j7hamnosjdzq9d76j58e7ti8p8c831ot5mtuotw3m89zaupacm1rwwp9q6ay9ch7gz4wqnb",
+      "bytes": 361904
+    },
+    {
+      "name": "lame-4.0_1.pkg",
+      "remote": "All/Hashed/lame-4.0_1~2$r18o7hia.pkg",
+      "checksum": "2$r18o7hiaxu6bo5bxkgxf9j6nh96q6kkfzr4g45996qcmn1wtn3n3bzsopbgb83czwt4ftden91kimxt1zn99jq7ykx76iqujytzjf3n",
+      "bytes": 354101
+    },
+    {
+      "name": "lcms2-2.19.1_1.pkg",
+      "remote": "All/Hashed/lcms2-2.19.1_1~2$ne4x1x8m.pkg",
+      "checksum": "2$ne4x1x8m8ghku98ze5ehz4e6qrfrba13ozogapin789jbwut63u9irjaeo1wysy3a9ss61oib3ucgwj3456forrasmtg7m3nrgw5knd",
+      "bytes": 2561075
+    },
+    {
+      "name": "fribidi-1.0.17_1.pkg",
+      "remote": "All/Hashed/fribidi-1.0.17_1~2$aypzp5dn.pkg",
+      "checksum": "2$aypzp5dnobuw91dsjujqfmds7jm8chmfhd4bhedtykciwp3jduikd8x855m9tn37rdpra5kd7o8fj64nhaqpkqa9he16b16my49ys8b",
+      "bytes": 89024
+    },
+    {
+      "name": "libunibreak-7.0,1.pkg",
+      "remote": "All/Hashed/libunibreak-7.0,1~2$36se9b8p.pkg",
+      "checksum": "2$36se9b8pcb4dhijr1pfk341f5eeyzjzrp66kg9yrw3e9cua3myi1gxxypd8qympdzwmogb98rq9jj1hcx8qx8d9uqnxfn4k6to5ytuy",
+      "bytes": 29628
+    },
+    {
+      "name": "libass-0.17.5_1.pkg",
+      "remote": "All/Hashed/libass-0.17.5_1~2$nzkccke8.pkg",
+      "checksum": "2$nzkccke8x4q1rgbgk3n7fed3xz8tpopzq5s834h3t3sdame7x39eb7fdfg7r7s5fd3t6e3aggx3zaxhx7kf8k7hbithj5zdf7i5hxnn",
+      "bytes": 124764
+    },
+    {
+      "name": "libudfread-1.2.0_1.pkg",
+      "remote": "All/Hashed/libudfread-1.2.0_1~2$g3xzqmsr.pkg",
+      "checksum": "2$g3xzqmsrqgjum3xfathf4seawaktcrwpbmtywrq4rfoqk4d1ua69pwwdddswsdxa9fc7bbwe5dizoyj8rgqge17boj1td6bwkcaynoy",
+      "bytes": 26359
+    },
+    {
+      "name": "libbluray-1.5.1_1,1.pkg",
+      "remote": "All/Hashed/libbluray-1.5.1_1,1~2$e5yp3joe.pkg",
+      "checksum": "2$e5yp3joe56yipwepbbfdqhtrsydisidg4wum7z8unodgyjcdr1q7s8gtwkd8p3drwsccwo8uj4bdgrjesbu78haq4z6tgu9w95wc83d",
+      "bytes": 159107
+    },
+    {
+      "name": "libdvdread-7.1.1.pkg",
+      "remote": "All/Hashed/libdvdread-7.1.1~2$u8g3e9we.pkg",
+      "checksum": "2$u8g3e9we3jp1u6hzbn5rh5bd6xnw16mfg4n36o4skwee44yudof7p7w4c4gm3oqtde4xybbspcsdxknau88q83kmi3y9bwxmsfgeaun",
+      "bytes": 98247
+    },
+    {
+      "name": "libdvdnav-7.0.0.pkg",
+      "remote": "All/Hashed/libdvdnav-7.0.0~2$1bemucb8.pkg",
+      "checksum": "2$1bemucb8grnuh9uwcdautids1ka8ywqb61put8obqp3dhwwe58bnhj1qnrbpahbyguk44fsbj5zk7j8b3h11m8pxn6zzhahyseqto1d",
+      "bytes": 63547
+    },
+    {
+      "name": "highway-1.4.0.pkg",
+      "remote": "All/Hashed/highway-1.4.0~2$qg1ak7sd.pkg",
+      "checksum": "2$qg1ak7sdej1y6stbcmpsr1kun91qmo3k43yf7xsykkgcpehykw5mubnzj854kgshi7f7wcuq45i8w613rcn71zdc5ey3469spj7wtcd",
+      "bytes": 1052172
+    },
+    {
+      "name": "icu-76.1_1,1.pkg",
+      "remote": "All/Hashed/icu-76.1_1,1~2$n8hojzwf.pkg",
+      "checksum": "2$n8hojzwf73brtzc6i4aw4sxz16ew3eff9euiaxpw5cacbnts7uo6og47cohmh6mzzquegmhu134ywqxk6nnf619mehhmgsc539a6c6d",
+      "bytes": 13717501
+    },
+    {
+      "name": "boost-libs-1.92.0.pkg",
+      "remote": "All/Hashed/boost-libs-1.92.0~2$z8nnz8dt.pkg",
+      "checksum": "2$z8nnz8dtowiusbmfuhyig7uk1zb3hr9bn4489mhe8i1gyfcu6hz989s5k7j7yjgtj5wj9rsxumj3am5fnf9njwrm9tey7ysj7f54gay",
+      "bytes": 16654653
+    },
+    {
+      "name": "py312-boost-libs-1.92.0.pkg",
+      "remote": "All/Hashed/py312-boost-libs-1.92.0~2$gofum8th.pkg",
+      "checksum": "2$gofum8thjkfmhry9je3mxeh4y4my9qpoka3uzrbyae6qw4day7mdy1esewjthubdmj5cx3ee7bfewm3zqih5tp7khf4agxmb3wuxxzn",
+      "bytes": 203003
+    },
+    {
+      "name": "binutils-2.44_1,1.pkg",
+      "remote": "All/Hashed/binutils-2.44_1,1~2$ayhuk89j.pkg",
+      "checksum": "2$ayhuk89jnt41ph39cf3dzaeqb8dkk3b3m1hcuxemcushp75n1kx6ndyektu3h99mbp4cwjbjwurjj1ontba5uaxk51wfad5dbg65mgy",
+      "bytes": 11737898
+    },
+    {
+      "name": "mpfr-4.2.2,1.pkg",
+      "remote": "All/Hashed/mpfr-4.2.2,1~2$fc1wauin.pkg",
+      "checksum": "2$fc1wauinjynkt6etpk59ktyumrrqd6gb4nwwcm3udszomidgbsqbtzzhks7qdgnaw8coahykerjyik79iacx4hmrwazrfqco4kttwbd",
+      "bytes": 526066
+    },
+    {
+      "name": "mpc-1.4.1.pkg",
+      "remote": "All/Hashed/mpc-1.4.1~2$gxatince.pkg",
+      "checksum": "2$gxatincejpsngim95dtytqsyzs6ye3iy5cpswuc86pu3kuanspksizxd9pnfsyzixdxzerpnbczxaewoth9etbbswm4h4yse4z9po1d",
+      "bytes": 124698
+    },
+    {
+      "name": "gcc14-14.2.0_8.pkg",
+      "remote": "All/Hashed/gcc14-14.2.0_8~2$neamjpqg.pkg",
+      "checksum": "2$neamjpqg51nq6xcci5xk8grc5iggnfqrgzxqzcp7ajgzyrp7wb51eki9j5n9axjhsmazfk4uuhdbqomjyc1fon41tjynyxoma7xwg6d",
+      "bytes": 98934281
+    },
+    {
+      "name": "openblas-0.3.34_2,2.pkg",
+      "remote": "All/Hashed/openblas-0.3.34_2,2~2$iczcrz9d.pkg",
+      "checksum": "2$iczcrz9dz5g85e8qjuyf51r6317tx5bce3rmforexz8a4b4a38y48y5jtzq5rwxhu9hy4w6cnbhy88aar8d1pttc37gaok5j9a7dyuy",
+      "bytes": 8977906
+    },
+    {
+      "name": "py312-numpy-2.4.6_2,1.pkg",
+      "remote": "All/Hashed/py312-numpy-2.4.6_2,1~2$5hixi9oc.pkg",
+      "checksum": "2$5hixi9ocrspgqmifw7auhpg1f38f81mnsafh9jkur8aqpdg6mjdznbeu9xkf833sx5h5r7rk7bkqstydegitzx9u8mfi1cry3eotshb",
+      "bytes": 20341805
+    },
+    {
+      "name": "Imath-3.2.3_1.pkg",
+      "remote": "All/Hashed/Imath-3.2.3_1~2$j9iwubsw.pkg",
+      "checksum": "2$j9iwubswk49ryfy949qzetdp5rzntcayuc65m8jznk8dwua94om3ezu76ci889rc11hht9ujuqy5jsy44gu7knpkreqorg8dczgp66b",
+      "bytes": 5229082
+    },
+    {
+      "name": "openjph-0.32.0.pkg",
+      "remote": "All/Hashed/openjph-0.32.0~2$kkke8zba.pkg",
+      "checksum": "2$kkke8zbaxk6z11w4bhzhhod4d5tqwr3mroicu3norecd1a5hku6xqtyiwij1yq665zqdgsr5qhqbc5sit4tcsgmgym7dq1ftaerufhy",
+      "bytes": 243931
+    },
+    {
+      "name": "openexr-3.4.19_1.pkg",
+      "remote": "All/Hashed/openexr-3.4.19_1~2$fb5fow64.pkg",
+      "checksum": "2$fb5fow64xj4ogz9rfap4tfirjphnepdxwh98tc74osd8pukzsmqcbkmzfjzj543t6p8fxkj94nb4ggcjzcu13opkgfqukr4je1xdzey",
+      "bytes": 917829
+    },
+    {
+      "name": "libjxl-0.13.0_1.pkg",
+      "remote": "All/Hashed/libjxl-0.13.0_1~2$asa76ufw.pkg",
+      "checksum": "2$asa76ufwhw4q17kpyb81x1mktomraxkebuuc54ubxrgxkrhkz3jo9i5kcryb31jysetmm9h6i1ac4exqjkuspsg7ygr9ao9nd915r7d",
+      "bytes": 1808993
+    },
+    {
+      "name": "shaderc-2026.4.pkg",
+      "remote": "All/Hashed/shaderc-2026.4~2$679bwc1b.pkg",
+      "checksum": "2$679bwc1bj1np1ctxmynfikqjoc3pqkdct47co51cjnyttu9uuo1n3i4mju51pcgrokhgekysc1fzocpdabgk3d5iwr5nokuj13r85hd",
+      "bytes": 3705919
+    },
+    {
+      "name": "vulkan-loader-1.4.360.pkg",
+      "remote": "All/Hashed/vulkan-loader-1.4.360~2$wtug1owo.pkg",
+      "checksum": "2$wtug1owo3acw7cd41incijy4mdmkccmjppsf5qx46sb7tfycj1tmm5pramrmqq5ngb78tep7awtku4b3owkeyo6wspff4m4o4w1wrky",
+      "bytes": 180998
+    },
+    {
+      "name": "xxhash-0.8.4.pkg",
+      "remote": "All/Hashed/xxhash-0.8.4~2$kkokh3fu.pkg",
+      "checksum": "2$kkokh3fu773ktm8sdi4a7to7ckgk6qded9odondymy3sq8un8pmowa4shszgpfwk7i15ekjwx9tic3nbgrsuecesch3do6oaim4d7qd",
+      "bytes": 108027
+    },
+    {
+      "name": "libplacebo-7.360.1.pkg",
+      "remote": "All/Hashed/libplacebo-7.360.1~2$q48tu1q3.pkg",
+      "checksum": "2$q48tu1q3fqq4dqqxm5zxsqcbysik5cy78sg7w6wfdbdie8mx576inxz9hswjcmiwg83ab4566p54e8iq7wn5ik7xhhjta1rwr16om9d",
+      "bytes": 562218
+    },
+    {
+      "name": "libXft-2.3.9.pkg",
+      "remote": "All/Hashed/libXft-2.3.9~2$scjpagrh.pkg",
+      "checksum": "2$scjpagrhtqsjdo8116w3jefpdcp9fdd731y3318aobjxoak8dge6upmqjqbo479p1ih7fznusrwhtagxnpc5juuweyx3efaweob7byd",
+      "bytes": 84208
+    },
+    {
+      "name": "libdatrie-0.2.14_1.pkg",
+      "remote": "All/Hashed/libdatrie-0.2.14_1~2$556mw3gd.pkg",
+      "checksum": "2$556mw3gdax4r89czh8gftcgx7m1tcqhke5fy4w1kmpuceibrxibu5bhni5kcr19yd89ujz6kpqzrzdneqd8eg3azfj91cs9y3gy8r5d",
+      "bytes": 41958
+    },
+    {
+      "name": "libthai-0.1.30.pkg",
+      "remote": "All/Hashed/libthai-0.1.30~2$4pxz1zhf.pkg",
+      "checksum": "2$4pxz1zhfr3dgycq5xx84kmim9sx38odbryk6gcpyirmofmtmbpar98ebge1wmykp41igagnwr4wm6pkr386niekt4b7baei81pnoaqn",
+      "bytes": 192748
+    },
+    {
+      "name": "pango-1.57.1_1.pkg",
+      "remote": "All/Hashed/pango-1.57.1_1~2$dia1q64i.pkg",
+      "checksum": "2$dia1q64im8g9we9cqn8j1m4w8krworpwsmeifeey8uxj16wzp458d6t9mh6dxm8gpwukyfapxwnufcgkagkid5uab7diznboqj9rymn",
+      "bytes": 2137145
+    },
+    {
+      "name": "librsvg2-rust-2.62.3_3.pkg",
+      "remote": "All/Hashed/librsvg2-rust-2.62.3_3~2$ou4jr3jb.pkg",
+      "checksum": "2$ou4jr3jbz4gj78kp4n5hmdkre3dybd6ibniw9y4zuw8qrx3wp85djkjk8u31xgh7bj13iz8zcopqx3c9wnf9pwnmjxx7u6prqduc3on",
+      "bytes": 3220287
+    },
+    {
+      "name": "libv4l-1.23.0_5.pkg",
+      "remote": "All/Hashed/libv4l-1.23.0_5~2$oec66byd.pkg",
+      "checksum": "2$oec66byd5zgx44jm74nut7kx1j96ogtgkfpdscjaeipq8mqk6scn6qgsp7s99cgskg1cwc9zyjmrczhysky7p7pnzq7hb9mux5uehbd",
+      "bytes": 409915
+    },
+    {
+      "name": "libva-2.24.1.pkg",
+      "remote": "All/Hashed/libva-2.24.1~2$gxmg1qdp.pkg",
+      "checksum": "2$gxmg1qdprtxyrg5p1uaqcdqj9kqnw1k1o3ryh6coy7ckbsbeys8cku4zgnbiabt491jf7rbuidfgmd6nzh4b1crtcxuff98de6d9uny",
+      "bytes": 208229
+    },
+    {
+      "name": "libvdpau-1.5.pkg",
+      "remote": "All/Hashed/libvdpau-1.5~2$sjqnrgf4.pkg",
+      "checksum": "2$sjqnrgf4ajpm71q5moaq87mnf83mn3c7neezmokdyuins9jnrzodrfn5dmebrc1oyaoqotwrszesgmscfiztuwbmoijwxspceejjped",
+      "bytes": 67287
+    },
+    {
+      "name": "libogg-1.3.6,4.pkg",
+      "remote": "All/Hashed/libogg-1.3.6,4~2$h3w9gydk.pkg",
+      "checksum": "2$h3w9gydk8iyree1j1bgxc4mm6tc7731z84tt5yzmfzfd64za6s7pbq1jc7i7iw1tk6cf9uqkmr1noqqaon518dscwdbzs3e6e5t65uy",
+      "bytes": 204672
+    },
+    {
+      "name": "libvorbis-1.3.7_3,3.pkg",
+      "remote": "All/Hashed/libvorbis-1.3.7_3,3~2$3ubz6cxb.pkg",
+      "checksum": "2$3ubz6cxbrofuzytarw8jooxwznbwrpe3kt9fptzijeytegwr9a6yctsfiaj9kjxyo3ri67aqi9pkhoqp4rq5wnqsa4ra3dz9n76jupn",
+      "bytes": 404801
+    },
+    {
+      "name": "libvpx-1.17.0_1.pkg",
+      "remote": "All/Hashed/libvpx-1.17.0_1~2$4xny3ehj.pkg",
+      "checksum": "2$4xny3ehj7wugii5q3tx8e6wdrqtp7xwssp19whehu7q5amz4orq8pixpkyx7cf1uufbu65i4xepufrfeuoch4uh4z6w9xf1dkgcjs1d",
+      "bytes": 1562707
+    },
+    {
+      "name": "libx264-0.165.3223_1.pkg",
+      "remote": "All/Hashed/libx264-0.165.3223_1~2$rhmkpnci.pkg",
+      "checksum": "2$rhmkpncix8iy6sg6mcxticouxnkupzd17yx5b1z7g4cnz9uxwrhuaoq1gd1rdfef67k96fmhdaocnkwohttm43pzcy4hc3o1bwwsaeb",
+      "bytes": 672439
+    },
+    {
+      "name": "opus-1.6.1_1.pkg",
+      "remote": "All/Hashed/opus-1.6.1_1~2$jetysfz6.pkg",
+      "checksum": "2$jetysfz6u5bjwesg7qzk15rnumeb6rfuttugc1hi7qazsfteim96sk1hnw44t4cgw5brj9ei7ek4yosdfsuug38ym4rfunfh8kcj98y",
+      "bytes": 4439634
+    },
+    {
+      "name": "bash-5.3.20_1.pkg",
+      "remote": "All/Hashed/bash-5.3.20_1~2$e638pxwm.pkg",
+      "checksum": "2$e638pxwmeb5jaf4dew65m7ta7k9ofodqq559fizxyingjg8q6m6iktup6so3f7h75tzjutzjbu5qk58q9pfi3e5x1d7zwp3qsx16ujn",
+      "bytes": 1963944
+    },
+    {
+      "name": "srt-1.5.7_1.pkg",
+      "remote": "All/Hashed/srt-1.5.7_1~2$d1pjz998.pkg",
+      "checksum": "2$d1pjz998rrwuib9qzi6wskmdtutkcy6mz9qfzxyk8bcddg43o4gmnc7hmuokqgckitk5zaufunec8534ro1wuhobun1h3ize46f9yyy",
+      "bytes": 479308
+    },
+    {
+      "name": "svt-av1-4.2.0.pkg",
+      "remote": "All/Hashed/svt-av1-4.2.0~2$arnhd9ag.pkg",
+      "checksum": "2$arnhd9agfm4zzypyxkotxt153s1ifbxn8u8cc99h1gxez4kesa594g6dtakdzg4wz5yozngdwwa3xkzyng47hignxyxc1g9ejiqanay",
+      "bytes": 2078450
+    },
+    {
+      "name": "webp-1.6.0.pkg",
+      "remote": "All/Hashed/webp-1.6.0~2$db98ju8e.pkg",
+      "checksum": "2$db98ju8e4iz3n8wo7zcwbsg3nic7b9r5f8xug1oi4ekoffi7zdpeff48x6e9x5wzachysnuyyta9hfr3ujhkiyyo5o1dgewrs3am86y",
+      "bytes": 494715
+    },
+    {
+      "name": "x265-4.1_1.pkg",
+      "remote": "All/Hashed/x265-4.1_1~2$7bzbrebw.pkg",
+      "checksum": "2$7bzbrebwp5mjcan7cpe43tbk8366s98ksiamee3gnbyjbewuamiji4djoyd3cwxi75y7jk3hdux1g8yjqqhxudpwyjph6a977e8mpiy",
+      "bytes": 2202044
+    },
+    {
+      "name": "ffmpeg-9.0.2_2,1.pkg",
+      "remote": "All/Hashed/ffmpeg-9.0.2_2,1~2$uxf6nn4c.pkg",
+      "checksum": "2$uxf6nn4cc41qbkdbf3uoz65csu6hpz78jwqdjkyb84yyfx1ugz5w6bw9nquhembygdhnudnh7yyg5i5ggqomuhd7bgfpscc99pit3bn",
+      "bytes": 13142540
+    },
+    {
+      "name": "openh264-2.6.0_1,2.pkg",
+      "remote": "All/Hashed/openh264-2.6.0_1,2~2$8jda83pz.pkg",
+      "checksum": "2$8jda83pzuzeyaut7hx8r4sd4sqdhfa9ormgehf5zhfhm8ehc9jn1dj57ackjzw83qo9yebf61tnuit6ow1yqffmesfu9m1wanemz7en",
+      "bytes": 604886
+    },
+    {
+      "name": "openjpeg-2.5.4_3.pkg",
+      "remote": "All/Hashed/openjpeg-2.5.4_3~2$i6g9b9k5.pkg",
+      "checksum": "2$i6g9b9k54gpkjpgsm1o6mayies5fwupm1jrroib4miy7ffbc676ccchzj3gh45joc14hgfqa8dubdu5pbb5cr5d7dg4n74754t6sdcy",
+      "bytes": 340699
+    },
+    {
+      "name": "libXScrnSaver-1.2.5.pkg",
+      "remote": "All/Hashed/libXScrnSaver-1.2.5~2$pzcndh3a.pkg",
+      "checksum": "2$pzcndh3azjso1hxewp9r6nfceipbc3nbmbgm57o9dkjhiionmjpdssuehfz5d86eg7mjie6uqcsztcxnj8yjo8bhhros6w48b38nbnd",
+      "bytes": 15442
+    },
+    {
+      "name": "libXcursor-1.2.3_1.pkg",
+      "remote": "All/Hashed/libXcursor-1.2.3_1~2$rn3q1bmw.pkg",
+      "checksum": "2$rn3q1bmwexg5kuy11ywyd8rezd5xnus7t4ymgbo899ez75r48au6q96azwyw3m15wxpuh87djwdjxxu6xw6jo7ea16js8zo56gjtrry",
+      "bytes": 45668
+    },
+    {
+      "name": "libxkbcommon-1.13.2_1.pkg",
+      "remote": "All/Hashed/libxkbcommon-1.13.2_1~2$roogeoj9.pkg",
+      "checksum": "2$roogeoj9awpb4jqoums9foqjzumjiftqmf9ghpebmbrtwzo5yf57xtfc99fyt89soa36xjxmzcektxn1r8k89ap9pm5heuppdtg9pgb",
+      "bytes": 314879
+    },
+    {
+      "name": "sdl2-2.32.10_3.pkg",
+      "remote": "All/Hashed/sdl2-2.32.10_3~2$ywzo7np4.pkg",
+      "checksum": "2$ywzo7np49m3edihcjb3oztzcxf6w5hum6k8wu8ea4gb3wm5fbob7ue4ii5nbbz57tt6zzbg33e1dw8j15ohh43teaxkk1zo1ydua1zy",
+      "bytes": 1437100
+    },
+    {
+      "name": "libheif-1.23.7_1.pkg",
+      "remote": "All/Hashed/libheif-1.23.7_1~2$1kii3tha.pkg",
+      "checksum": "2$1kii3tha8xru9xnpppz6kdmm6kiiwyb61c11p9ksfyeyxjqxknnpgfxoe5r67dh8jynffk8xwpm1r9wsc13r4q9a67ctehpw4ssyxab",
+      "bytes": 902747
+    },
+    {
+      "name": "libid3tag-0.16.4_1.pkg",
+      "remote": "All/Hashed/libid3tag-0.16.4_1~2$d1tr8zkq.pkg",
+      "checksum": "2$d1tr8zkq4ndropuayamp967qyyt3uxttytx6k8qt3tts68nabs5urkxyspwcg7ryww1zkhxhqo3t1s71kfzyne3k1uagjm1rb49w7rd",
+      "bytes": 43329
+    },
+    {
+      "name": "imlib2-1.12.7_2,2.pkg",
+      "remote": "All/Hashed/imlib2-1.12.7_2,2~2$g6q3yeyt.pkg",
+      "checksum": "2$g6q3yeyt4314dg4fkasm1zgzfkez6tc9do45u3ru8t9izgytn11ic6ce4beon4oqe7au7iq6jduptrujxriteae76g8go7cffmfxify",
+      "bytes": 600448
+    },
+    {
+      "name": "libXinerama-1.1.6_1,1.pkg",
+      "remote": "All/Hashed/libXinerama-1.1.6_1,1~2$ycwqpa48.pkg",
+      "checksum": "2$ycwqpa48noaw5o75retkz6z3k6rkp71bz1keccfukzp8osucwc65tn8o715zuumxbiicrpa4wh3844c7rx5razg8xmb1oi9cgr81fcy",
+      "bytes": 10815
+    },
+    {
+      "name": "xcb-util-0.4.1,1.pkg",
+      "remote": "All/Hashed/xcb-util-0.4.1,1~2$efy1nh6k.pkg",
+      "checksum": "2$efy1nh6knu4wcoknaewfedmyqfm9sqi9egti484j5wkczfrek3gjswq6b7y8rbe8eq8836wr5szpduemoqf63xyj7so1wm91hj9xnnn",
+      "bytes": 14812
+    },
+    {
+      "name": "startup-notification-0.12_4.pkg",
+      "remote": "All/Hashed/startup-notification-0.12_4~2$efkfcx61.pkg",
+      "checksum": "2$efkfcx61w3o5mm6h8my534xi3tcd578sdcb5i3ofj6p7ecbhoyfiqt5ttampxys8xqks4zjgtefcdsjjto78abk1k4c7des9xn1j9fy",
+      "bytes": 35614
+    },
+    {
+      "name": "openbox-3.6_14.pkg",
+      "remote": "All/Hashed/openbox-3.6_14~2$gnfywoj9.pkg",
+      "checksum": "2$gnfywoj9wt75g8f6zgmjqw6ftckauqnttcuut43gspifapz43cbawhkqgp836a81fpxnpngmysy7sms6zutjs64sqje65a1wikiiwub",
+      "bytes": 405704
+    },
+    {
+      "name": "dbus-1.16.4_1,1.pkg",
+      "remote": "All/Hashed/dbus-1.16.4_1,1~2$1gy994f7.pkg",
+      "checksum": "2$1gy994f7e6te4ij37g9zz11hai1hg4t7grcpms81c8jmh3qekm9gbrzaz8eth3sfsagr6obtsqqbphdtubx59xu13fsye3sdkcs6uqd",
+      "bytes": 326371
+    },
+    {
+      "name": "gsettings-desktop-schemas-47.1_2.pkg",
+      "remote": "All/Hashed/gsettings-desktop-schemas-47.1_2~2$5idpyg3c.pkg",
+      "checksum": "2$5idpyg3c4zqwrmfwde8b35k9zrogf93iat5fq4dq3ik5tgxek9ek8ugjjophtktzo7o4grkjsszds3mooqk5nynuk3h4qi73o49rweb",
+      "bytes": 768854
+    },
+    {
+      "name": "libXres-1.2.3_1.pkg",
+      "remote": "All/Hashed/libXres-1.2.3_1~2$8ckzja1j.pkg",
+      "checksum": "2$8ckzja1jjkuq57rop5mc9jxe3dpbfyd3fnapxg4rwgqmefyb67e87a3ck7popdbb8germykrtg3aw4837txx5r3am3qa3p8staooxzd",
+      "bytes": 11716
+    },
+    {
+      "name": "libXtst-1.2.6_1.pkg",
+      "remote": "All/Hashed/libXtst-1.2.6_1~2$gesmwm68.pkg",
+      "checksum": "2$gesmwm68jyt3a8nyro1kkdjmobdgkjec6g99m85xst8rjzexo11eh5sp69fxmcgtx1gxy1tc5mp9g9xiy8mkcr1jkjnwychpwgmqtun",
+      "bytes": 21178
+    },
+    {
+      "name": "at-spi2-core-2.60.4.pkg",
+      "remote": "All/Hashed/at-spi2-core-2.60.4~2$djbrzp3h.pkg",
+      "checksum": "2$djbrzp3hnebdiys73kbzmxon6fw4e379dboe447bso9x6rqxkef8yqtnjqqxweqkqzdkygb89gixukiptdqzaibbujses39tzkssneb",
+      "bytes": 622021
+    },
+    {
+      "name": "dbus-glib-0.116_1.pkg",
+      "remote": "All/Hashed/dbus-glib-0.116_1~2$95hg4u76.pkg",
+      "checksum": "2$95hg4u76mkdkosn5j4ojr6o6s7t73oo9gncxna9mo8jrmp1frxqt9m46fhmqs9xu78r635zpbk4ep7cyswxo6astwb6nd44pt7pw4ad",
+      "bytes": 175213
+    },
+    {
+      "name": "desktop-file-utils-0.28.pkg",
+      "remote": "All/Hashed/desktop-file-utils-0.28~2$ntyk6bn4.pkg",
+      "checksum": "2$ntyk6bn4b8uhad3if6e8dtezw9cktgfqwr7jg1cj8rme3zhcdeqznrrgdbt3wf7ekwhwsm13f97xxbmafhe9p3d5f5mtjsaiaii1qqy",
+      "bytes": 50694
+    },
+    {
+      "name": "gtk-update-icon-cache-3.24.42.pkg",
+      "remote": "All/Hashed/gtk-update-icon-cache-3.24.42~2$c7nc4g4q.pkg",
+      "checksum": "2$c7nc4g4qbe18uwe4xjf4sifw7xkom5fqxhbni84smyuufqf8r8yphdztzjg33c3f6xho1ia7gbauoya1ko4rbx3id5tw9doax1o118n",
+      "bytes": 89417
+    },
+    {
+      "name": "adwaita-icon-theme-legacy-46.2.pkg",
+      "remote": "All/Hashed/adwaita-icon-theme-legacy-46.2~2$ypgqzrx5.pkg",
+      "checksum": "2$ypgqzrx5ye3gpxb8wsmkowd93wq1jojiktnsesi8ofwx57dcasehmijj4fut8rmubwp3w9jrczu6rjijys7sytp43oxinbddzuh195y",
+      "bytes": 2178976
+    },
+    {
+      "name": "adwaita-icon-theme-47.0.pkg",
+      "remote": "All/Hashed/adwaita-icon-theme-47.0~2$eb3pd78j.pkg",
+      "checksum": "2$eb3pd78jkn1mh8pbjbg89xjjt3upedfiwwwnads1e86z1rzufdxs5br8iggso16we3rewtdu83rt4j6jadxawhai51ijd75jt39yuzd",
+      "bytes": 537213
+    },
+    {
+      "name": "py312-setuptools-63.1.0_4.pkg",
+      "remote": "All/Hashed/py312-setuptools-63.1.0_4~2$w7hjgy3m.pkg",
+      "checksum": "2$w7hjgy3mubsobqcwbrapwb1ykokauc1pxr6757kj1j895gcdewhbxrfbxzwjsxsi44dztwwb1xz5zkym5ey9kid5mqyk8rby1rrffdb",
+      "bytes": 1453852
+    },
+    {
+      "name": "gobject-introspection-1.86.0,1.pkg",
+      "remote": "All/Hashed/gobject-introspection-1.86.0,1~2$4dgdgxgw.pkg",
+      "checksum": "2$4dgdgxgwr4ugifg3hhn141f7mukzzm3ma1zeepzwwey5cotprifa33u3eyoqgkghsxnmoysdyhacqdcud9ow8mqy4g4aig4uc9hnjon",
+      "bytes": 667301
+    },
+    {
+      "name": "json-glib-1.10.8.pkg",
+      "remote": "All/Hashed/json-glib-1.10.8~2$p43n8c91.pkg",
+      "checksum": "2$p43n8c91apwdafuwm3swhkezdrkx6xfipyguh4fqj85x1krjcq7nz5ermrz74czeweuhmb5qwn5qw1hq5qygd7pb8xzyz9pignnq3yn",
+      "bytes": 1315937
+    },
+    {
+      "name": "libgusb-0.4.9_1.pkg",
+      "remote": "All/Hashed/libgusb-0.4.9_1~2$pqqepk1n.pkg",
+      "checksum": "2$pqqepk1nzb8d4ricwm74qfw6xtko31ekdqhggegcu9ycjqfcakg5k5ypr4ka1fd3scbik74o53ax6otybrq6y3dm336kc4rgzdr1quy",
+      "bytes": 1161113
+    },
+    {
+      "name": "duktape-lib-2.7.0_1.pkg",
+      "remote": "All/Hashed/duktape-lib-2.7.0_1~2$6nmxdtrq.pkg",
+      "checksum": "2$6nmxdtrq9ha96odjfyjsiufi5crqxuj3qn57qu8bkbs7mjyhyfeey8izfbjnx9cf9uf4tsjtxt7uzqzen9oe7i5gbmqoe6ixyx36mzb",
+      "bytes": 258470
+    },
+    {
+      "name": "polkit-127_1.pkg",
+      "remote": "All/Hashed/polkit-127_1~2$nrktexo4.pkg",
+      "checksum": "2$nrktexo44ch11m6sk7r3a3nwnko7w45kboi3qrtijhsmreq5c8oy3rs78wi5fed9z7otzwsj7hmo94hfson7xgyssmiduhtsxo8bysb",
+      "bytes": 182950
+    },
+    {
+      "name": "sqlite3-3.54.1_1,1.pkg",
+      "remote": "All/Hashed/sqlite3-3.54.1_1,1~2$44i7a7zr.pkg",
+      "checksum": "2$44i7a7zrpj5scfswefuqg17ygnx9yz3wbhx3ybuxpc3fyuu6jqzacu8qobrtipawrcmkmx4dt7oyefhgsn7ssj4dtxiq134g93w6oad",
+      "bytes": 1401573
+    },
+    {
+      "name": "colord-1.4.8_2.pkg",
+      "remote": "All/Hashed/colord-1.4.8_2~2$tffu1bar.pkg",
+      "checksum": "2$tffu1barqieb4qd4wmpn5bthut37ofkubyjrk7w9my3baj3ga67jwqm8tpix8ekxe9wunproo6eap6badbbuxyzhnh3n15wpmsnr1ad",
+      "bytes": 863488
+    },
+    {
+      "name": "gdbm-1.26.pkg",
+      "remote": "All/Hashed/gdbm-1.26~2$dm1w96o4.pkg",
+      "checksum": "2$dm1w96o4kzwgku6847zcqbf86pbmit874ywdzgbmwxapmsksie6cy9bowr6fdi89hsnaen5fybter89ymrowbukbdzpot5efxnx5r9b",
+      "bytes": 259340
+    },
+    {
+      "name": "gnome_subr-1.0.pkg",
+      "remote": "All/Hashed/gnome_subr-1.0~2$womnb465.pkg",
+      "checksum": "2$womnb465363qunthgkaguiwxfh9q4ihcdn6j5zzbjoectc8bd9mzm3py81uut77n4q8wdwe74uo3auzmjtjhguoye879rz6ewdkcgjy",
+      "bytes": 2125
+    },
+    {
+      "name": "libdaemon-0.14_2.pkg",
+      "remote": "All/Hashed/libdaemon-0.14_2~2$uqy4bfq3.pkg",
+      "checksum": "2$uqy4bfq31m1qc3da1p3otx47b9q1t788uii3ae9iosr7aaz5eg5fk19owswujgen8rkkwm7q1koaexptrgzn9b6refo6pnu33gh3u4b",
+      "bytes": 37075
+    },
+    {
+      "name": "libevent-2.1.13_1.pkg",
+      "remote": "All/Hashed/libevent-2.1.13_1~2$1x3gxot8.pkg",
+      "checksum": "2$1x3gxot8byfzuap1bzzjpnmc3ofi7otzws4orwbp3yu6396ug8yfb9fuxsew6dekuu84yhyywoqgtmsg88u5wwo37skr7kwxb1x8obd",
+      "bytes": 358267
+    },
+    {
+      "name": "avahi-app-0.8_7.pkg",
+      "remote": "All/Hashed/avahi-app-0.8_7~2$xp11ugdh.pkg",
+      "checksum": "2$xp11ugdhtn8kpbeusfec41dmpkbqd15tacg88hjf8j45zyxeqnztezopy5nbxapwoq1kf3opjrfcx7cmob4fseq9t5hb9c86xkeeazb",
+      "bytes": 389440
+    },
+    {
+      "name": "libpaper-1.1.28_1.pkg",
+      "remote": "All/Hashed/libpaper-1.1.28_1~2$jq6ow9nq.pkg",
+      "checksum": "2$jq6ow9nqano9j1wdk996rdtxgw6ppgofgy41nxsmhc1qsreauz4rkk5arem43pqxjdoufixa8fzx79ro58bh8r8exmaosaag7yntf8y",
+      "bytes": 26889
+    },
+    {
+      "name": "cups-2.4.20_2.pkg",
+      "remote": "All/Hashed/cups-2.4.20_2~2$hfed3ehe.pkg",
+      "checksum": "2$hfed3eheik83uhwzbdjqz9sfngzdomkjqorfgyzfs78fispfjt3mjwssksc81ey5a8ktnufox8xtj7iw31fo841pkoehx7wusbzidqy",
+      "bytes": 5666111
+    },
+    {
+      "name": "hicolor-icon-theme-0.18.pkg",
+      "remote": "All/Hashed/hicolor-icon-theme-0.18~2$suk1jny1.pkg",
+      "checksum": "2$suk1jny1mfstyab3tgtmzg1e4cdumhy7mw7577x3a9z5cnnencc1wu3z11acuwe7tuhro5iako157ua3decwbep37f3dscri6nn4pjn",
+      "bytes": 17950
+    },
+    {
+      "name": "libXcomposite-0.4.7,1.pkg",
+      "remote": "All/Hashed/libXcomposite-0.4.7,1~2$4d6z9x1f.pkg",
+      "checksum": "2$4d6z9x1fhjfeqfuoyu1m3tf6dzz1okwbt74wssk9boysjkubmhxf45acsbhpoetjx5qnipryr37odkjf39u1s6ic1zb6gco9uh6w6gn",
+      "bytes": 12254
+    },
+    {
+      "name": "gtk3-3.24.52_1.pkg",
+      "remote": "All/Hashed/gtk3-3.24.52_1~2$d63yc9bx.pkg",
+      "checksum": "2$d63yc9bxtryrs5gmsgcbkr733kwsk19z98q9yu1au9ykxu9k7b9shpqr7pejwgab45t33yxxbwjsbwm45g8kusooszu5sfnbc1edtub",
+      "bytes": 13536250
+    },
+    {
+      "name": "pciids-20260922.pkg",
+      "remote": "All/Hashed/pciids-20260922~2$dpctm5qd.pkg",
+      "checksum": "2$dpctm5qd1q1dwugd8sao9n9s1ksbsc36a8m86e9eowofxs9q39p3ooncbxcdrb7nskqgze88u8jnmp13nco13m86wkkx3f9657ndqzd",
+      "bytes": 307244
+    },
+    {
+      "name": "libpci-3.15.0.pkg",
+      "remote": "All/Hashed/libpci-3.15.0~2$a1ph5n7r.pkg",
+      "checksum": "2$a1ph5n7rwcbq5bdfjezfdaqyyg65zzguq6ueth65sj5zg44hecroipqtqwixhy715mzfg4go7wyofmsws78u7awgkukifnrb7xq464d",
+      "bytes": 81303
+    },
+    {
+      "name": "nspr-4.41_1.pkg",
+      "remote": "All/Hashed/nspr-4.41_1~2$mu459cp7.pkg",
+      "checksum": "2$mu459cp7wck94wg8j6x81uhmx38p6j5hm6abtkctffm84b6f5oo9x6rwpukf43ef9tojdsd88iaos7t3ssib1je4cmdqn6uprgewofd",
+      "bytes": 268188
+    },
+    {
+      "name": "nss-3.134_1.pkg",
+      "remote": "All/Hashed/nss-3.134_1~2$cumgwu4u.pkg",
+      "checksum": "2$cumgwu4ur4zto3kzij8cj663fpwwuwhm4xkd5nty718fef44kxmfgx5q7thn5o8kupf8a4kuuecacijbft9jdgzg6eqibiysykmxe8n",
+      "bytes": 2282187
+    },
+    {
+      "name": "firefox-161.0,2.pkg",
+      "remote": "All/Hashed/firefox-161.0,2~2$dcq744o3.pkg",
+      "checksum": "2$dcq744o3hb4bx6oh1dz3ptgo9rr6ct45projayjttypum8gk9pq5oqikuptxmswy1i3nfdaxh3y5kibsh6gfirmi1bsfpgbyduno4ud",
+      "bytes": 91479026
+    },
+    {
+      "name": "python3-3_4.pkg",
+      "remote": "All/Hashed/python3-3_4~2$efyeb4we.pkg",
+      "checksum": "2$efyeb4wec3mtuaz3xy7x7pc7uyacaukgw6upfycetga4fzxotzjcug9odow3xkxntqqpif4qycmd3csm5rumhe9ik1p5bdqouycyhtn",
+      "bytes": 1544
+    },
+    {
+      "name": "mkfontscale-1.2.4.pkg",
+      "remote": "All/Hashed/mkfontscale-1.2.4~2$thfe1bm3.pkg",
+      "checksum": "2$thfe1bm3wxcz8n6gesbuadsatidn35s4th4agjpnbg49tds9o7z5a538stfcp79hdz7ke4okwf3j361oeppc94f5zbctdmr9nzctdmb",
+      "bytes": 23045
+    },
+    {
+      "name": "dejavu-2.37_4.pkg",
+      "remote": "All/Hashed/dejavu-2.37_4~2$wtewyzy9.pkg",
+      "checksum": "2$wtewyzy9d1e5awpnahnzbkggqcfikhu6e6xx7nwenji3wxznq7o45dcwriktfsbmw77ijxsn61wmu7d1zhmtxyyh9k3wmdcspti8z5b",
+      "bytes": 2767492
+    }
+  ]
+}

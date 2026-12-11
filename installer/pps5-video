@@ -1,0 +1,84 @@
+#!/bin/sh
+set -eu
+
+fail() {
+    printf '%s\n' "$*" >&2
+    exit 1
+}
+
+display_devices() {
+    awk -F '[[:space:]]+' '
+        /class=0x03[[:xdigit:]]{4}([[:space:]]|$)/ {
+            vendor = ""
+            for (i = 1; i <= NF; i++) {
+                if ($i ~ /^vendor=0x[[:xdigit:]]{4}$/)
+                    vendor = substr($i, 10)
+                if (vendor == "" && $i ~ /^chip=0x[[:xdigit:]]{8}$/)
+                    vendor = substr($i, 12)
+            }
+            print tolower(vendor)
+        }'
+}
+
+case "${1:-status}" in
+    status)
+        pciconf -l | awk '/class=0x03[[:xdigit:]]{4}([[:space:]]|$)/'
+        printf 'Perfil: %s (%s)\n' "$(sysrc -n pps5_video_driver 2>/dev/null || printf basico)" \
+            "$(sysrc -n pps5_video_enable 2>/dev/null || printf NO)"
+        exit 0
+        ;;
+    setup|safe) [ "$(id -u)" -eq 0 ] || fail 'Execute como root no modo de manutenção.' ;;
+    *) fail 'Uso: pps5-video status | safe | setup [auto|intel|amd|amd-legacy|nvidia|nvidia-470]' ;;
+esac
+
+if [ "$1" = safe ]; then
+    sysrc pps5_video_enable=NO
+    printf '%s\n' 'O próximo boot usará o vídeo básico.'
+    exit 0
+fi
+
+case "$(freebsd-version -k)" in
+    14.4-RELEASE|14.4-RELEASE-p[0-9]*) [ "$(uname -m)" = amd64 ] || fail 'O PPS5 requer amd64.' ;;
+    *) fail 'Os perfis desta versão do PPS5 requerem FreeBSD 14.4-RELEASE amd64.' ;;
+esac
+devices=$(pciconf -l)
+vendors=$(printf '%s\n' "$devices" | display_devices)
+profile=${2:-auto}
+if [ "$profile" = auto ]; then
+    case "$vendors" in
+        8086) profile=intel ;;
+        1002) profile=amd ;;
+        10de) fail 'Use pps5-video setup nvidia ou nvidia-470, conforme o modelo.' ;;
+        *) fail 'A detecção requer uma única GPU compatível. Consulte pps5-video status e escolha o perfil.' ;;
+    esac
+fi
+
+case "$profile" in
+    intel) vendor=8086; module=i915kms; package=drm-kmod; firmware_prefix=gpu-firmware-intel-kmod- ;;
+    amd) vendor=1002; module=amdgpu; package=drm-kmod; firmware_prefix=gpu-firmware-amd-kmod- ;;
+    amd-legacy) vendor=1002; module=radeonkms; package=drm-kmod; firmware_prefix=gpu-firmware-radeon-kmod- ;;
+    nvidia) vendor=10de; module=nvidia-modeset; package=nvidia-driver; firmware_prefix= ;;
+    nvidia-470) vendor=10de; module=nvidia-modeset; package=nvidia-driver-470; firmware_prefix= ;;
+    *) fail 'Perfil desconhecido. Consulte pps5-video sem argumentos para ver as GPUs.' ;;
+esac
+printf '%s\n' "$vendors" | grep -Fxq "$vendor" || fail 'Não foi encontrada uma GPU desse fabricante.'
+
+set -- "$package"
+if [ -n "$firmware_prefix" ]; then
+    firmware=$(fwget -n -q pci)
+    for name in $firmware; do
+        case "$name" in
+            "$firmware_prefix"*) set -- "$@" "$name" ;;
+        esac
+    done
+fi
+if [ "$vendor" = 10de ]; then
+    # Keep NVIDIA's userland and kernel module on the same driver version.
+    pkg install -r FreeBSD "$@"
+else
+    pkg install "$@"
+fi
+pkg info -e "$package" || fail "O pacote $package não foi instalado."
+[ -f "/boot/modules/$module.ko" ] || fail "Módulo ausente: $module"
+sysrc pps5_video_driver="$module" pps5_video_enable=YES
+printf '%s\n' 'Reinicie para usar o perfil. O menu de boot oferece Vídeo de emergência.'

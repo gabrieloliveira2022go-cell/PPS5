@@ -1,0 +1,7 @@
+/cache/
+/dist/
+*.iso
+*.qcow2
+*.log
+/tools/node_modules/
+

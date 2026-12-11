@@ -1,0 +1,2 @@
+#!/bin/sh
+sh /pps5/deploy-console.sh "$1" /pps5

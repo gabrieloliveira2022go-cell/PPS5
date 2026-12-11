@@ -37,10 +37,12 @@ fs.writeFileSync(path.join(directory, "text.lua"), terminal.join("\n"));
 animation.finish();
 const gif = Buffer.from(animation.bytes());
 if (process.argv[2]) fs.writeFileSync(path.resolve(process.argv[2]), gif);
-const page = path.join(project, "app", "PPS5.html");
-const source = fs.readFileSync(page, "utf8");
-const replacement = 'data-animation="data:image/gif;base64,' + gif.toString("base64") + '"';
-const pattern = /data-animation="(?:__PPS5_INTRO__|data:image\/gif;base64,[^"]*)"/;
-if (!pattern.test(source)) throw new Error("Não encontrei o destino da animação no HTML.");
-fs.writeFileSync(page, source.replace(pattern,replacement));
+if (process.argv[3]) {
+  const page = path.resolve(process.argv[3]);
+  const source = fs.readFileSync(page, "utf8");
+  const replacement = 'data-animation="data:image/gif;base64,' + gif.toString("base64") + '"';
+  const pattern = /data-animation="(?:__PPS5_INTRO__|data:image\/gif;base64,[^"]*)"/;
+  if (!pattern.test(source)) throw new Error("Não encontrei o destino da animação no HTML.");
+  fs.writeFileSync(page, source.replace(pattern, replacement));
+}
 

@@ -2,7 +2,7 @@
 
 O PPS5 é um sistema de console independente para PCs x86-64 e máquinas virtuais. Usa o FreeBSD 14.4 como base e abre uma interface em português com jogos próprios, suporte a controles no Firefox e perfis locais.
 
-[Baixar a ISO e o arquivo SHA-256](https://github.com/gabrieloliveira2022go-cell/PPS5/releases/tag/v0.5.0) · [Guia de instalação e recuperação](installer/LEIA-ME.md) · [Quadro público de acompanhamento](https://github.com/users/gabrieloliveira2022go-cell/projects/1)
+[Baixar a ISO e o arquivo SHA-256](https://github.com/gabrieloliveira2022go-cell/PPS5/releases/tag/v0.5.1) · [Guia de instalação e recuperação](installer/LEIA-ME.md) · [Quadro público de acompanhamento](https://github.com/users/gabrieloliveira2022go-cell/projects/1)
 
 ![Tela inicial do PPS5 com o jogo Rota Astral em destaque](docs/screenshots/tela-inicial.png)
 
@@ -24,6 +24,8 @@ A tela inicial foi capturada no PPS5 0.4.2 instalado em uma máquina virtual. A 
 ## Instalar ou experimentar
 
 Para instalar em uma VM, use 4 GB de RAM e um disco virtual vazio de 12 GB ou mais. Anexe a ISO como CD/DVD, escolha **Iniciar instalador**, conclua a instalação, ejete a ISO e reinicie.
+
+Na ISO, **Experimentar modo Live** abre um terminal temporário sem pedir usuário ou senha. Digite `exit` para voltar ao menu da ISO. Instale o PPS5 para usar a interface gráfica, os jogos e a Steam.
 
 Para abrir a interface direto no navegador, use `app/PPS5.html`. As setas movem o foco, Enter confirma, Esc volta e Home abre o menu rápido. Controles com mapeamento padrão também podem navegar e jogar.
 

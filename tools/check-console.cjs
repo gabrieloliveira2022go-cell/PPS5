@@ -1,7 +1,7 @@
 const fs = require("node:fs");
 const vm = require("node:vm");
 const assert = require("node:assert/strict");
-const html = fs.readFileSync(process.argv[2] || "cache/console-ui.html", "utf8");
+const html = fs.readFileSync(process.argv[2] || "cache/payload/PPS5.html", "utf8");
 const elements = new Map();
 const events = {};
 const state = new Map();

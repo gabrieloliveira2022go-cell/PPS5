@@ -50,6 +50,9 @@ if [ "${PPS5_STARTX:-}" = yes ] && [ -n "${PPS5_X_READY:-}" ]; then
 fi
 if [ "${PPS5_SAFE_VIDEO:-}" = yes ]; then
     export LIBGL_ALWAYS_SOFTWARE=1 MOZ_WEBRENDER=0
+elif [ "${PPS5_STARTX:-}" = yes ]; then
+    # Choose the monitor mode before Firefox builds the full-screen interface.
+    /usr/local/bin/pps5-video preferred 2>/dev/null || :
 fi
 
 state_dir="$HOME/.local/share/pps5"

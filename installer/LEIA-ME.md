@@ -1,4 +1,4 @@
-# PPS5 0.5.1
+# PPS5 0.5.2
 
 ISO de instalação para PC x86-64 e máquina virtual, com FreeBSD 14.4 e um ambiente original de console. A mídia inclui a base e os pacotes gráficos para instalar sem internet.
 
@@ -18,6 +18,8 @@ Rota Astral, Pulso Neon e Farol Prismático. Os perfis locais têm favoritos, re
 ## Aceleração gráfica
 
 A instalação offline inclui os drivers básicos para UEFI e BIOS. Os perfis de aceleração são opcionais e baixam os pacotes dos repositórios do FreeBSD. A compatibilidade depende do modelo da GPU.
+
+Com um único monitor e um driver que informa o modo preferido, a sessão gráfica usa essa resolução ao iniciar. Em um terminal da própria sessão Xorg, `pps5-video resolution` lista as saídas e os modos disponíveis. Se a lista mostrar `HDMI-1` e `1920x1080`, `pps5-video resolution HDMI-1 1920x1080` aplica esse modo na sessão atual.
 
 1. Abra **Modo de manutenção** pelo menu de boot. Pressione Enter para abrir o shell de root. Se o sistema de arquivos estiver somente para leitura, use `mount -uw /`. Se a rede já estiver configurada, `service netif start` e `service routing start` a iniciam nesse modo.
 2. Execute `pps5-video status` para consultar as GPUs detectadas. Escolha um perfil e confirme a instalação dos pacotes.
